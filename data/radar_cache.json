@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-25 11:55:12",
+  "timestamp": "2026-12-28 13:51:54",
   "mode": "full",
-  "elapsed_seconds": 298.8,
+  "elapsed_seconds": 441.3,
   "summary": {
     "total_universe": 903,
     "successfully_scanned": 893,
@@ -59,7 +59,7 @@
       "name": "Jack Henry & Associates",
       "sector": "Financials",
       "price": 158.8,
-      "pe": 21.4,
+      "pe": 21.81,
       "forward_pe": 19.88,
       "debt_to_equity": 5.7,
       "rev_growth_pct": 8.8,
@@ -77,10 +77,10 @@
       "status": "ALPHA_ALERT",
       "score": 110,
       "reasons": [
-        "Zdravý fundament (P/E: 21.4, D/E: 5.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 21.8, D/E: 5.7%, kladné FCF)",
         "Zdravá sleva -17.9% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($158.8) drží nad SMA 200 ($153.9) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 21.4 <= 24.0",
+        "Atraktivní valuace P/E 21.8 <= 24.0",
         "Vysoká rentabilita (ROE: 24.3%, čistá marže: 20.0%)",
         "Výrazná sleva v optimální zóně -17.9%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +25.2%",
@@ -99,8 +99,8 @@
       "name": "SEI Investments Company",
       "sector": "Financials",
       "price": 100.71,
-      "pe": 17.42,
-      "forward_pe": 14.26,
+      "pe": 17.51,
+      "forward_pe": 14.37,
       "debt_to_equity": 2.4,
       "rev_growth_pct": 14.4,
       "profit_margin_pct": 28.1,
@@ -117,10 +117,10 @@
       "status": "ALPHA_ALERT",
       "score": 110,
       "reasons": [
-        "Zdravý fundament (P/E: 17.4, D/E: 2.4%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.5, D/E: 2.4%, kladné FCF)",
         "Zdravá sleva -10.2% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($100.71) drží nad SMA 200 ($96.98) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 17.4 <= 24.0",
+        "Atraktivní valuace P/E 17.5 <= 24.0",
         "Vysoká rentabilita (ROE: 27.3%, čistá marže: 28.1%)",
         "Výrazná sleva v optimální zóně -10.2%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +20.8%",
@@ -139,8 +139,8 @@
       "name": "TE Connectivity",
       "sector": "Information Technology",
       "price": 220.36,
-      "pe": 20.0,
-      "forward_pe": 14.55,
+      "pe": 19.91,
+      "forward_pe": 14.36,
       "debt_to_equity": 45.8,
       "rev_growth_pct": 11.9,
       "profit_margin_pct": 16.4,
@@ -157,10 +157,10 @@
       "status": "ALPHA_ALERT",
       "score": 110,
       "reasons": [
-        "Zdravý fundament (P/E: 20.0, D/E: 45.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 19.9, D/E: 45.8%, kladné FCF)",
         "Zdravá sleva -12.7% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($220.36) drží nad SMA 200 ($210.52) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 20.0 <= 24.0",
+        "Atraktivní valuace P/E 19.9 <= 24.0",
         "Vysoká rentabilita (ROE: 24.6%, čistá marže: 16.4%)",
         "Výrazná sleva v optimální zóně -12.7%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +15.2%",
@@ -180,7 +180,7 @@
       "sector": "Information Technology",
       "price": 466.63,
       "pe": 24.35,
-      "forward_pe": 19.28,
+      "forward_pe": 19.26,
       "debt_to_equity": 28.5,
       "rev_growth_pct": 18.8,
       "profit_margin_pct": 41.2,
@@ -206,11 +206,11 @@
         "Stabilní/rostoucí tržby (+18.8% YoY)"
       ],
       "news": [
-        "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
-        "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-        "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem"
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+        "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+        "In 2027, we'll become bot bosses",
+        "Oracle Stock Shows Where An AI Bubble Would Burst",
+        "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI"
       ]
     }
   ],
@@ -228,7 +228,7 @@
       "roe_pct": 38.7,
       "target_price": 315.91,
       "upside_pct": 19.5,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 399572736,
       "rsi": 52.7,
       "sma_50": 266.45,
@@ -260,7 +260,7 @@
       "sector": "Materials",
       "price": 40.93,
       "pe": 20.99,
-      "forward_pe": 11.22,
+      "forward_pe": 11.21,
       "debt_to_equity": 74.0,
       "rev_growth_pct": 10.5,
       "profit_margin_pct": 5.3,
@@ -286,11 +286,11 @@
         "Stabilní/rostoucí tržby (+10.5% YoY)"
       ],
       "news": [
+        "How Many Shares of Avient, RPM International or Cabot Pay $1,000 a Month in Dividends?",
+        "Avient or Archer-Daniels-Midland: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+        "Franklin Templeton or Avient: The One Dividend Stock I’d Hold for the Next 20 Years",
         "Avient or Dominion: The One Dividend Stock I’d Hold for the Next 10 Years",
-        "Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
-        "PepsiCo vs. Avient: Which Dividend Stock Pays You More in 10 Years?",
-        "How Many Shares of Avient, RPM International or Air Products and Chemicals Pay $1,000 a Month in Dividends?",
-        "Is Avient (AVNT) Priced For Its Cash Flow Potential?"
+        "Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine"
       ]
     },
     {
@@ -325,11 +325,11 @@
         "Stabilní/rostoucí tržby (+1.4% YoY)"
       ],
       "news": [
+        "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio",
         "Are Medical Stocks Lagging  Alpha Cognition Inc. (ACOG) This Year?",
         "Elevance Health Estimates Rise: Is the Stock a Buy Right Now?",
         "CVS' 2027 Growth Outlook Hinges on Consumer and Membership Trends",
-        "Elevance Turned $1,000 Into $891 in Five Years While the S&P 500 Reached $1,703",
-        "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates"
+        "Elevance Turned $1,000 Into $891 in Five Years While the S&P 500 Reached $1,703"
       ]
     },
     {
@@ -364,11 +364,11 @@
         "Stabilní/rostoucí tržby (+14.2% YoY)"
       ],
       "news": [
+        "Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
         "Should You Invest in the Invesco Energy Exploration & Production ETF (PXE)?",
         "Should You Invest in the Invesco S&P SmallCap Energy ETF (PSCE)?",
         "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
-        "Should You Invest in the Invesco Food & Beverage ETF (PBJ)?",
-        "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs"
+        "Should You Invest in the Invesco Food & Beverage ETF (PBJ)?"
       ]
     },
     {
@@ -376,7 +376,7 @@
       "name": "Encompass Health",
       "sector": "Health Care",
       "price": 126.92,
-      "pe": 20.31,
+      "pe": 20.77,
       "forward_pe": 18.43,
       "debt_to_equity": 78.7,
       "rev_growth_pct": 8.9,
@@ -394,10 +394,10 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 20.3, D/E: 78.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 20.8, D/E: 78.7%, kladné FCF)",
         "Zdravá sleva -11.8% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($126.92) drží nad SMA 200 ($115.95) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 20.3 <= 24.0",
+        "Atraktivní valuace P/E 20.8 <= 24.0",
         "Výrazná sleva v optimální zóně -11.8%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +23.5%",
         "Stabilní/rostoucí tržby (+8.9% YoY)"
@@ -455,7 +455,7 @@
       "sector": "Industrials",
       "price": 196.19,
       "pe": 22.89,
-      "forward_pe": 16.61,
+      "forward_pe": 16.63,
       "debt_to_equity": 42.8,
       "rev_growth_pct": 7.5,
       "profit_margin_pct": 13.6,
@@ -532,7 +532,7 @@
       "name": "Centene Corporation",
       "sector": "Health Care",
       "price": 64.35,
-      "pe": 22.27,
+      "pe": 22.11,
       "forward_pe": 11.55,
       "debt_to_equity": 69.7,
       "rev_growth_pct": 0.2,
@@ -550,10 +550,10 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 22.3, D/E: 69.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 22.1, D/E: 69.7%, kladné FCF)",
         "Zdravá sleva -17.6% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($64.35) drží nad SMA 200 ($59.78) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 22.3 <= 24.0",
+        "Atraktivní valuace P/E 22.1 <= 24.0",
         "Výrazná sleva v optimální zóně -17.6%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +18.3%",
         "Stabilní/rostoucí tržby (+0.2% YoY)"
@@ -571,7 +571,7 @@
       "name": "Acuity Brands",
       "sector": "Industrials",
       "price": 313.37,
-      "pe": 18.6,
+      "pe": 18.38,
       "forward_pe": 13.43,
       "debt_to_equity": 27.2,
       "rev_growth_pct": 2.9,
@@ -589,10 +589,10 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 18.6, D/E: 27.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 18.4, D/E: 27.2%, kladné FCF)",
         "Zdravá sleva -17.6% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($313.37) drží nad SMA 200 ($312.26) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 18.6 <= 24.0",
+        "Atraktivní valuace P/E 18.4 <= 24.0",
         "Výrazná sleva v optimální zóně -17.6%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +18.1%",
         "Stabilní/rostoucí tržby (+2.9% YoY)"
@@ -618,7 +618,7 @@
       "roe_pct": 18.3,
       "target_price": 357.83,
       "upside_pct": 17.2,
-      "analyst_consensus": "STRONG_BUY",
+      "analyst_consensus": "NONE",
       "fcf": 2532162560,
       "rsi": 49.2,
       "sma_50": 305.63,
@@ -688,7 +688,7 @@
       "name": "Chevron Corporation",
       "sector": "Energy",
       "price": 209.73,
-      "pe": 15.4,
+      "pe": 15.1,
       "forward_pe": 12.9,
       "debt_to_equity": 16.8,
       "rev_growth_pct": 34.8,
@@ -706,20 +706,20 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 15.4, D/E: 16.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 15.1, D/E: 16.8%, kladné FCF)",
         "Zdravá sleva -11.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($209.73) drží nad SMA 200 ($199.07) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 15.4 <= 24.0",
+        "Atraktivní valuace P/E 15.1 <= 24.0",
         "Výrazná sleva v optimální zóně -11.3%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +15.2%",
         "Stabilní/rostoucí tržby (+34.8% YoY)"
       ],
       "news": [
-        "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
-        "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News",
-        "Newell Brands or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years",
-        "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-        "Trump's Iran Decision Reveals Trouble for Energy Stocks"
+        "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+        "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
+        "Chevron Deal Resets Latin American Oil With Ecopetrol Stock In The Spotlight",
+        "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
+        "He Leases His Permian Ranch for Wastewater Wells at 68 and Collects $200,000 a Year as Data Centers Eye the Water. The Payday Turns 85% of His Social Security Check Taxable"
       ]
     },
     {
@@ -727,7 +727,7 @@
       "name": "ConocoPhillips",
       "sector": "Energy",
       "price": 136.24,
-      "pe": 14.36,
+      "pe": 14.05,
       "forward_pe": 12.31,
       "debt_to_equity": 35.2,
       "rev_growth_pct": 29.3,
@@ -745,20 +745,20 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 14.4, D/E: 35.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 14.0, D/E: 35.2%, kladné FCF)",
         "Zdravá sleva -11.7% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($136.24) drží nad SMA 200 ($126.56) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 14.4 <= 24.0",
+        "Atraktivní valuace P/E 14.0 <= 24.0",
         "Vysoká rentabilita (ROE: 17.7%, čistá marže: 16.8%)",
         "Výrazná sleva v optimální zóně -11.7%",
         "Stabilní/rostoucí tržby (+29.3% YoY)"
       ],
       "news": [
+        "If You Own Devon Stock, Watch Oil, Not Gas",
         "Does Energy ETF FENY Protect You When Stocks Fall?",
         "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
         "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
-        "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
-        "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?"
+        "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?"
       ]
     },
     {
@@ -767,7 +767,7 @@
       "sector": "Energy",
       "price": 47.92,
       "pe": 12.71,
-      "forward_pe": 12.05,
+      "forward_pe": 12.17,
       "debt_to_equity": 18.8,
       "rev_growth_pct": 19.7,
       "profit_margin_pct": 26.2,
@@ -805,8 +805,8 @@
       "name": "EOG Resources",
       "sector": "Energy",
       "price": 147.72,
-      "pe": 9.54,
-      "forward_pe": 8.68,
+      "pe": 9.36,
+      "forward_pe": 8.91,
       "debt_to_equity": 25.0,
       "rev_growth_pct": 42.7,
       "profit_margin_pct": 28.1,
@@ -823,20 +823,20 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 9.5, D/E: 25.0%, kladné FCF)",
+        "Zdravý fundament (P/E: 9.4, D/E: 25.0%, kladné FCF)",
         "Zdravá sleva -11.0% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($147.72) drží nad SMA 200 ($142.84) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 9.5 <= 24.0",
+        "Atraktivní valuace P/E 9.4 <= 24.0",
         "Vysoká rentabilita (ROE: 25.8%, čistá marže: 28.1%)",
         "Výrazná sleva v optimální zóně -11.0%",
         "Stabilní/rostoucí tržby (+42.7% YoY)"
       ],
       "news": [
+        "If You Own Devon Stock, Watch Oil, Not Gas",
+        "EOG Resources or RLI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
         "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
         "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
-        "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?",
-        "Should You Buy OXY For Its Free Cash Flow?",
-        "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years"
+        "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?"
       ]
     },
     {
@@ -852,7 +852,7 @@
       "roe_pct": 21.6,
       "target_price": 161.33,
       "upside_pct": 9.8,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 554750016,
       "rsi": 40.7,
       "sma_50": 153.1,
@@ -988,11 +988,11 @@
         "Stabilní/rostoucí tržby (+8.1% YoY)"
       ],
       "news": [
+        "3 Financial Stocks Retail Investors Are Watching as Cash Yields Stay Higher",
+        "AI Can “Transfer Your Account to the Cheapest Safe Provider,” per Naval Ravikant. That’s a Warning for JPMorgan",
         "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
         "Higher Rates Keep Cash Attractive for Federated Hermes, Raymond James and Blackstone",
-        "Five Years of Cyber Spend “Just Became the Budget for the Next Five Months.” Palo Alto Collects First",
-        "Tech Propels Stocks Higher to Kick Off Busy Week",
-        "The Yield Curve Gets Flatter"
+        "Five Years of Cyber Spend “Just Became the Budget for the Next Five Months.” Palo Alto Collects First"
       ]
     },
     {
@@ -1000,8 +1000,8 @@
       "name": "FactSet",
       "sector": "Financials",
       "price": 310.44,
-      "pe": 21.31,
-      "forward_pe": 14.28,
+      "pe": 20.34,
+      "forward_pe": 14.24,
       "debt_to_equity": 74.1,
       "rev_growth_pct": 5.9,
       "profit_margin_pct": 21.9,
@@ -1018,10 +1018,10 @@
       "status": "WATCHLIST",
       "score": 100,
       "reasons": [
-        "Zdravý fundament (P/E: 21.3, D/E: 74.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 20.3, D/E: 74.1%, kladné FCF)",
         "Zdravá sleva -10.8% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($310.44) drží nad SMA 200 ($267.47) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 21.3 <= 24.0",
+        "Atraktivní valuace P/E 20.3 <= 24.0",
         "Vysoká rentabilita (ROE: 25.9%, čistá marže: 21.9%)",
         "Výrazná sleva v optimální zóně -10.8%",
         "Stabilní/rostoucí tržby (+5.9% YoY)"
@@ -1105,11 +1105,11 @@
         "Stabilní/rostoucí tržby (+2.0% YoY)"
       ],
       "news": [
+        "AI start-ups face collapse in funding crunch, British billionaire warns",
+        "AI start-ups face collapse in funding crunch, British billionaire warns",
+        "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
         "PayPal Turned Down $60.50 From Stripe. Its Stock Is Still Down 4.3% in 2026",
-        "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
-        "Investors Heavily Search PayPal Holdings, Inc. (PYPL): Here is What You Need to Know",
-        "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
-        "Michael Burry sees opportunity in Lululemon and Birkenstock"
+        "CME vs. PayPal: Which Stock Is a Better Buy for 2027?"
       ]
     },
     {
@@ -1144,11 +1144,11 @@
         "Stabilní/rostoucí tržby (+10.2% YoY)"
       ],
       "news": [
+        "A Fresh Start for Your Portfolio: 3 ETFs for Investors Who Own Too Much Tech",
         "Exelixis Shares Higher on Strong CABOMETYX Sales, Pipeline Progress",
         "Own Exelixis? Your $68 Mostly Pays For After 2031",
         "Here’s What $10,000 Invested in Exelixis Could Be Worth in 5 Years If Zanzalintinib Delivers",
-        "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "EXEL Stock Soars 35.9% in Six Months: Buy, Sell or Hold The Stock?"
+        "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead"
       ]
     },
     {
@@ -1202,7 +1202,7 @@
       "roe_pct": 29.1,
       "target_price": 617.0,
       "upside_pct": 22.6,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 265511120,
       "rsi": 33.0,
       "sma_50": 532.29,
@@ -1233,7 +1233,7 @@
       "sector": "Materials",
       "price": 108.69,
       "pe": 12.61,
-      "forward_pe": 10.93,
+      "forward_pe": 10.94,
       "debt_to_equity": 15.6,
       "rev_growth_pct": 15.2,
       "profit_margin_pct": 34.7,
@@ -1258,11 +1258,11 @@
         "Stabilní/rostoucí tržby (+15.2% YoY)"
       ],
       "news": [
+        "Gold Hit a Record Near $5,600 in January and Has Fallen by About a Third Since. These 2 ETFs Let a Retiree Own a Little Without a Safe",
         "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
         "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
         "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
-        "Can a Gold Mining Stock Pay a Retiree’s Bills?",
-        "Is Southern Copper Stock Paying You Enough For The Swings?"
+        "Can a Gold Mining Stock Pay a Retiree’s Bills?"
       ]
     },
     {
@@ -1271,7 +1271,7 @@
       "sector": "Financials",
       "price": 261.79,
       "pe": 10.34,
-      "forward_pe": 9.6,
+      "forward_pe": 9.59,
       "debt_to_equity": 61.6,
       "rev_growth_pct": 7.0,
       "profit_margin_pct": 22.5,
@@ -1334,11 +1334,11 @@
         "Stabilní/rostoucí tržby (+19.1% YoY)"
       ],
       "news": [
-        "Should iShares Russell Top 200 ETF (IWL) Be on Your Investing Radar?",
-        "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
-        "Crypto got what it wanted in 2026. So what went wrong?",
-        "How Wall Street adapted as NYSE moves into tokenized stocks",
-        "Was there even a bitcoin supercycle after crypto hit 2026 bear market?"
+        "Should You Invest in the iShares U.S. Healthcare ETF (IYH)?",
+        "Should iShares S&P 500 Growth ETF (IVW) Be on Your Investing Radar?",
+        "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
+        "Ireland puts Ripple, Kraken and Consensys beside BlackRock on new digital assets group",
+        "BlackRock (BLK) Let Its Second Asia Private Credit Fund Finish Without A New Deal"
       ]
     },
     {
@@ -1352,8 +1352,8 @@
       "rev_growth_pct": 4.0,
       "profit_margin_pct": 5.5,
       "roe_pct": 12.9,
-      "target_price": 34.31,
-      "upside_pct": 18.3,
+      "target_price": 34.67,
+      "upside_pct": 19.6,
       "analyst_consensus": "BUY",
       "fcf": 120150624,
       "rsi": 57.8,
@@ -1368,7 +1368,7 @@
         "Zdravá sleva -15.9% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($29.0) drží nad SMA 200 ($26.08) – dlouhodobý trend neporušen",
         "Výrazná sleva v optimální zóně -15.9%",
-        "Konsenzus Wall Street indikuje silný růstový potenciál +18.3%",
+        "Konsenzus Wall Street indikuje silný růstový potenciál +19.6%",
         "Stabilní/rostoucí tržby (+4.0% YoY)"
       ],
       "news": [
@@ -1410,11 +1410,11 @@
         "Stabilní/rostoucí tržby (+11.3% YoY)"
       ],
       "news": [
-        "How AI Rollout At Addus HomeCare Stock Has Changed Its Investment Story",
-        "ADUS vs. ELAN: Which Stock Is the Better Value Option?",
-        "ELAN Unveils $600 Million Buyback as Cash Flow Reshapes Its Options",
-        "Should You Buy ELAN as Innovation Growth Meets a Premium Valuation?",
-        "ELAN Gains 18.8% in 3 Months: Can Innovation Keep the Rally Going?"
+        "Opinion: At 14x Earnings, Zoetis Doesn’t “Need a Ton to Go Right.” Time to Buy?",
+        "Opinion: Zoetis “Could Easily Be Worth Something Like $150 a Share,” Close to a Double. What Has to Go Right?",
+        "Opinion: Zoetis’s Last Decade “Was a One Off.” Holders Shouldn’t Count on a Repeat",
+        "Zoetis’s Rivals Fight “Over the Same Pool of Patients” With Discounts. That Squeezes Zoetis’s Pricing Power",
+        "How AI Rollout At Addus HomeCare Stock Has Changed Its Investment Story"
       ]
     },
     {
@@ -1460,7 +1460,7 @@
       "name": "MSA Safety",
       "sector": "Industrials",
       "price": 190.66,
-      "pe": 24.07,
+      "pe": 24.47,
       "forward_pe": 18.99,
       "debt_to_equity": 82.4,
       "rev_growth_pct": 14.5,
@@ -1478,7 +1478,7 @@
       "status": "WATCHLIST",
       "score": 95,
       "reasons": [
-        "Zdravý fundament (P/E: 24.1, D/E: 82.4%, kladné FCF)",
+        "Zdravý fundament (P/E: 24.5, D/E: 82.4%, kladné FCF)",
         "Zdravá sleva -8.7% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($190.66) drží nad SMA 200 ($176.18) – dlouhodobý trend neporušen",
         "Vysoká rentabilita (ROE: 22.1%, čistá marže: 15.0%)",
@@ -1498,8 +1498,8 @@
       "name": "Allstate",
       "sector": "Financials",
       "price": 264.27,
-      "pe": 5.99,
-      "forward_pe": 9.23,
+      "pe": 6.03,
+      "forward_pe": 9.15,
       "debt_to_equity": 23.2,
       "rev_growth_pct": 0.5,
       "profit_margin_pct": 16.6,
@@ -1524,11 +1524,11 @@
         "Stabilní/rostoucí tržby (+0.5% YoY)"
       ],
       "news": [
+        "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
         "Allstate (ALL) Laps the Stock Market: Here's Why",
         "Allstate Stock: 3 Key Takeaways Investors Should Know",
         "P&C insurance outlook and Allstate: peak profits as pricing softens",
-        "Market Chatter: Allstate Faced Cyberattack After Cutting Hundreds of Technology Jobs",
-        "Buffett Gave Berkshire Shares, Not Cash. Should You?"
+        "Market Chatter: Allstate Faced Cyberattack After Cutting Hundreds of Technology Jobs"
       ]
     },
     {
@@ -1562,11 +1562,11 @@
         "Stabilní/rostoucí tržby (+12.2% YoY)"
       ],
       "news": [
+        "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
+        "Smartphones Were Supposed to Kill Garmin. $1,000 Invested a Decade Ago Is Worth More Than $6,500 Now",
         "Garmin (GRMN) Laps the Stock Market: Here's Why",
         "Starlink’s Mini 2 Reaches Its First Customers. Musk Calls It “Awesome for Any Travel.” Can It Revive Slowing Net Adds?",
-        "Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal: “A Transformative Moment”",
-        "How Is Garmin's Stock Performance Compared to Other Technology Stocks",
-        "Outlook 2027: 5 Stocks to Watch Next Year"
+        "Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal: “A Transformative Moment”"
       ]
     },
     {
@@ -1574,7 +1574,7 @@
       "name": "Lantheus Holdings",
       "sector": "Health Care",
       "price": 102.45,
-      "pe": 25.55,
+      "pe": 25.49,
       "forward_pe": 15.4,
       "debt_to_equity": 46.0,
       "rev_growth_pct": 1.5,
@@ -1650,8 +1650,8 @@
       "name": "Devon Energy",
       "sector": "Energy",
       "price": 43.59,
-      "pe": 10.21,
-      "forward_pe": 8.56,
+      "pe": 9.97,
+      "forward_pe": 8.82,
       "debt_to_equity": 26.7,
       "rev_growth_pct": 74.0,
       "profit_margin_pct": 16.3,
@@ -1668,19 +1668,19 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 10.2, D/E: 26.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 10.0, D/E: 26.7%, kladné FCF)",
         "Zdravá sleva -17.3% od maxima (pásmo -5.0% až -20.0%)",
-        "Atraktivní valuace P/E 10.2 <= 24.0",
+        "Atraktivní valuace P/E 10.0 <= 24.0",
         "Výrazná sleva v optimální zóně -17.3%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +33.1%",
         "Stabilní/rostoucí tržby (+74.0% YoY)"
       ],
       "news": [
+        "If You Own Devon Stock, Watch Oil, Not Gas",
+        "Murphy Oil or Devon Energy: The One Dividend Stock I’d Hold for the Next 20 Years",
+        "Better Dividend Stock for Retirees: Devon Energy vs. Kraft Heinz",
         "Devon Energy (DVN) Exceeds Market Returns: Some Facts to Consider",
-        "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?",
-        "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-        "Wall Street Thinks Devon Energy Is a Buy. Here’s the Number It’s Missing.",
-        "Better Dividend Stock for Retirees: Devon Energy vs. General Mills"
+        "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?"
       ]
     },
     {
@@ -1790,11 +1790,11 @@
         "Stabilní/rostoucí tržby (+4.8% YoY)"
       ],
       "news": [
+        "How Many Shares of Avient, RPM International or Cabot Pay $1,000 a Month in Dividends?",
         "RPM International (RPM) Stock Looks Cheap Against Its Cash Flow Value",
         "How Many Shares of Avient, RPM International or Air Products and Chemicals Pay $1,000 a Month in Dividends?",
         "3 Building Products Stocks for 2027 With AI Data Center Growth Upside",
-        "How Many Shares of RPM International, Air Products and Chemicals or Cabot Pay $1,000 a Month in Dividends?",
-        "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter"
+        "How Many Shares of RPM International, Air Products and Chemicals or Cabot Pay $1,000 a Month in Dividends?"
       ]
     },
     {
@@ -1802,7 +1802,7 @@
       "name": "APA Corporation",
       "sector": "Energy",
       "price": 41.91,
-      "pe": 6.62,
+      "pe": 6.81,
       "forward_pe": 7.41,
       "debt_to_equity": 42.2,
       "rev_growth_pct": 31.5,
@@ -1820,10 +1820,10 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 6.6, D/E: 42.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 6.8, D/E: 42.2%, kladné FCF)",
         "⚠️ Hluboký propad (-20.9% z max). Pozor na padající nůž.",
         "Cena ($41.91) drží nad SMA 200 ($40.78) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 6.6 <= 24.0",
+        "Atraktivní valuace P/E 6.8 <= 24.0",
         "Vysoká rentabilita (ROE: 33.3%, čistá marže: 23.5%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +18.5%",
         "Stabilní/rostoucí tržby (+31.5% YoY)"
@@ -1841,7 +1841,7 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "price": 160.16,
-      "pe": 16.19,
+      "pe": 16.48,
       "forward_pe": 13.15,
       "debt_to_equity": 12.6,
       "rev_growth_pct": 32.6,
@@ -1859,19 +1859,19 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 16.2, D/E: 12.6%, kladné FCF)",
+        "Zdravý fundament (P/E: 16.5, D/E: 12.6%, kladné FCF)",
         "Zdravá sleva -15.0% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($160.16) drží nad SMA 200 ($157.69) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 16.2 <= 24.0",
+        "Atraktivní valuace P/E 16.5 <= 24.0",
         "Výrazná sleva v optimální zóně -15.0%",
         "Stabilní/rostoucí tržby (+32.6% YoY)"
       ],
       "news": [
-        "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-        "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market",
-        "4 Integrated Energy Stocks Backed by Favorable Industry Trends",
-        "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
-        "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?"
+        "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+        "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
+        "Here’s How Much Phillips 66 Stock You’d Need to Own to Collect $2,000 a Month in Passive Income",
+        "Retirees Can Buy a Paycheck for Life With an Annuity but There’s an Important Trade-Off",
+        "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds"
       ]
     },
     {
@@ -1879,8 +1879,8 @@
       "name": "Medtronic",
       "sector": "Health Care",
       "price": 94.26,
-      "pe": 18.16,
-      "forward_pe": 14.94,
+      "pe": 18.27,
+      "forward_pe": 14.95,
       "debt_to_equity": 57.6,
       "rev_growth_pct": 4.5,
       "profit_margin_pct": 17.5,
@@ -1897,19 +1897,19 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 18.2, D/E: 57.6%, kladné FCF)",
+        "Zdravý fundament (P/E: 18.3, D/E: 57.6%, kladné FCF)",
         "Zdravá sleva -11.2% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($94.26) drží nad SMA 200 ($87.89) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 18.2 <= 24.0",
+        "Atraktivní valuace P/E 18.3 <= 24.0",
         "Výrazná sleva v optimální zóně -11.2%",
         "Stabilní/rostoucí tržby (+4.5% YoY)"
       ],
       "news": [
-        "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?",
-        "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
-        "Is Johnson & Johnson Stock A Safe Investment?",
-        "Medtronic (MDT) Stock Looks Cheap Based On Future Cash Flow",
-        "Why Medtronic (MDT) Is Back In The Spotlight"
+        "A Weak Year Hasn't Made Abbott Stock Cheap",
+        "Social Security Retirees Get a Bigger Check in 2027. These 3 Healthcare Dividend Stocks Can Raise Your Income Even More",
+        "3 Health Care Dividend Stocks That Don’t Depend on Blockbuster Drugs",
+        "2 Dividend Stocks to Buy Now and Never Sell",
+        "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?"
       ]
     },
     {
@@ -1943,11 +1943,11 @@
         "Stabilní/rostoucí tržby (+11.9% YoY)"
       ],
       "news": [
-        "Billionaire Andreas Halvorsen Increased His Stake in Both Sides of a Corporate Breakup to $1.15 Billion",
-        "UPS and FedEx win additional Hong Kong air traffic rights",
-        "Which Dates Could Move UPS Stock The Most?",
-        "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
-        "Who Gets Paid When You Buy An Anthropologie Dress?"
+        "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.",
+        "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
+        "Christmas Isn't Over for These 3 Stocks: The Business of Holiday Returns",
+        "UPS Stock And 2 Logistics Leaders Backed by Easier US China Trade",
+        "Billionaire Andreas Halvorsen Increased His Stake in Both Sides of a Corporate Breakup to $1.15 Billion"
       ]
     },
     {
@@ -1955,7 +1955,7 @@
       "name": "American International Group",
       "sector": "Financials",
       "price": 77.43,
-      "pe": 12.51,
+      "pe": 12.53,
       "forward_pe": 8.84,
       "debt_to_equity": 26.8,
       "rev_growth_pct": 16.4,
@@ -2019,11 +2019,11 @@
         "Stabilní/rostoucí tržby (+7.2% YoY)"
       ],
       "news": [
+        "Is This the Right Time to Retain Omnicell Stock in Your Portfolio?",
+        "A $10 Billion Hedge Fund Has 84% of Its Stock Portfolio in Just 3 Stocks. Solventum Is 28% of It",
         "Is Edwards Lifesciences Stock Worth Keeping in Your Portfolio Now?",
         "Is This the Right Time to Add NVST Stock to Your Portfolio?",
-        "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30",
-        "Is Agilent Technologies Stock Worth Keeping in Your Portfolio for Now?",
-        "Is Tempus AI Stock Worth Keeping in Your Portfolio for Now?"
+        "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30"
       ]
     },
     {
@@ -2031,7 +2031,7 @@
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "price": 23.99,
-      "pe": 17.77,
+      "pe": 17.64,
       "forward_pe": 20.49,
       "debt_to_equity": 86.1,
       "rev_growth_pct": 1.4,
@@ -2049,10 +2049,10 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 17.8, D/E: 86.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.6, D/E: 86.1%, kladné FCF)",
         "Zdravá sleva -8.5% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($23.99) drží nad SMA 200 ($23.02) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 17.8 <= 24.0",
+        "Atraktivní valuace P/E 17.6 <= 24.0",
         "Výrazná sleva v optimální zóně -8.5%",
         "Stabilní/rostoucí tržby (+1.4% YoY)"
       ],
@@ -2069,7 +2069,7 @@
       "name": "PPG Industries",
       "sector": "Materials",
       "price": 116.98,
-      "pe": 16.43,
+      "pe": 16.29,
       "forward_pe": 13.49,
       "debt_to_equity": 86.6,
       "rev_growth_pct": 6.6,
@@ -2087,10 +2087,10 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 16.4, D/E: 86.6%, kladné FCF)",
+        "Zdravý fundament (P/E: 16.3, D/E: 86.6%, kladné FCF)",
         "Zdravá sleva -12.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($116.98) drží nad SMA 200 ($112.84) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 16.4 <= 24.0",
+        "Atraktivní valuace P/E 16.3 <= 24.0",
         "Výrazná sleva v optimální zóně -12.3%",
         "Stabilní/rostoucí tržby (+6.6% YoY)"
       ],
@@ -2107,8 +2107,8 @@
       "name": "Genpact",
       "sector": "Industrials",
       "price": 43.35,
-      "pe": 12.64,
-      "forward_pe": 9.58,
+      "pe": 12.75,
+      "forward_pe": 9.57,
       "debt_to_equity": 51.9,
       "rev_growth_pct": 7.3,
       "profit_margin_pct": 11.0,
@@ -2125,10 +2125,10 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 12.6, D/E: 51.9%, kladné FCF)",
+        "Zdravý fundament (P/E: 12.7, D/E: 51.9%, kladné FCF)",
         "Zdravá sleva -10.5% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($43.35) drží nad SMA 200 ($35.94) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 12.6 <= 24.0",
+        "Atraktivní valuace P/E 12.7 <= 24.0",
         "Výrazná sleva v optimální zóně -10.5%",
         "Stabilní/rostoucí tržby (+7.3% YoY)"
       ],
@@ -2171,11 +2171,11 @@
         "Stabilní/rostoucí tržby (+2.3% YoY)"
       ],
       "news": [
+        "Is Hershey Stock Cheap Next To Its Rivals?",
         "Is Mondelez International (MDLZ) A Bargain On Its Dividend Update And Leadership Change?",
         "Can Mondelez International (MDLZ) Stay Below Fair Value After 21% Gain?",
         "Mondelez International (MDLZ) Names Haris Bajramovic To Lead Southern Africa",
-        "BMO’s Top Packaged Food Picks",
-        "Can Hershey's Salty Snacks Expansion Drive Growth in 2027?"
+        "BMO’s Top Packaged Food Picks"
       ]
     },
     {
@@ -2209,11 +2209,11 @@
         "Stabilní/rostoucí tržby (+46.4% YoY)"
       ],
       "news": [
-        "CVI Falls 18.9% in a Month as Debt Clouds Its Refinery Expansion",
-        "Is CVI's Low Valuation Enough to Offset Debt and Earnings Risks?",
-        "Can CVI's Refinery Deal Deliver Lasting Cash Flow Growth?",
-        "Should You Buy Chevron Stock For Its Cash?",
-        "Where Does Your Gas Money Go?"
+        "Here’s How Much Phillips 66 Stock You’d Need to Own to Collect $2,000 a Month in Passive Income",
+        "3 US Large Cap Value Stocks Built For Higher Rates",
+        "A $129 Billion Hedge Fund Has $4.9 Billion, 31% of Its Stock Portfolio, in Phillips 66",
+        "69% of a $129 Billion Hedge Fund’s Stock Portfolio Is in 3 Stocks. Triple Flag Precious Metals Is 26%",
+        "CVI Falls 18.9% in a Month as Debt Clouds Its Refinery Expansion"
       ]
     },
     {
@@ -2221,7 +2221,7 @@
       "name": "Hartford (The)",
       "sector": "Financials",
       "price": 129.28,
-      "pe": 8.65,
+      "pe": 8.63,
       "forward_pe": 9.55,
       "debt_to_equity": 23.2,
       "rev_growth_pct": 3.9,
@@ -2239,19 +2239,19 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 8.7, D/E: 23.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 8.6, D/E: 23.2%, kladné FCF)",
         "Zdravá sleva -11.5% od maxima (pásmo -5.0% až -20.0%)",
-        "Atraktivní valuace P/E 8.7 <= 24.0",
+        "Atraktivní valuace P/E 8.6 <= 24.0",
         "Vysoká rentabilita (ROE: 23.3%, čistá marže: 15.6%)",
         "Výrazná sleva v optimální zóně -11.5%",
         "Stabilní/rostoucí tržby (+3.9% YoY)"
       ],
       "news": [
+        "Better Dividend Stock: Hartford Insurance vs. Avista",
+        "3 US Dividend Stocks Built For Higher Rates",
         "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls",
         "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
-        "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
-        "FNF vs HIG: balance sheet comparison for value investors",
-        "Better Dividend Stock for Retirees: U.S. Bancorp vs. Hartford Insurance"
+        "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook"
       ]
     },
     {
@@ -2259,8 +2259,8 @@
       "name": "Ameriprise Financial",
       "sector": "Financials",
       "price": 484.98,
-      "pe": 10.79,
-      "forward_pe": 9.44,
+      "pe": 10.84,
+      "forward_pe": 9.43,
       "debt_to_equity": 76.5,
       "rev_growth_pct": 6.1,
       "profit_margin_pct": 20.7,
@@ -2363,8 +2363,8 @@
       "news": [
         "‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance",
         "SSR Mining Strengthens US Portfolio With Roxmore Acquisition",
-        "FMC Wraps Up India Business Sale, Suspends Quarterly Dividends",
         "FUL Completes AMS Acquisition to Strengthen Medical Adhesives Business",
+        "FMC Wraps Up India Business Sale, Suspends Quarterly Dividends",
         "CF Industries Stock Rallies 42% YTD: What's Driving the Upside?"
       ]
     },
@@ -2487,8 +2487,8 @@
       "name": "Option Care Health",
       "sector": "Health Care",
       "price": 31.53,
-      "pe": 22.68,
-      "forward_pe": 15.14,
+      "pe": 22.85,
+      "forward_pe": 15.12,
       "debt_to_equity": 95.3,
       "rev_growth_pct": 4.1,
       "profit_margin_pct": 3.7,
@@ -2505,10 +2505,10 @@
       "status": "WATCHLIST",
       "score": 90,
       "reasons": [
-        "Zdravý fundament (P/E: 22.7, D/E: 95.3%, kladné FCF)",
+        "Zdravý fundament (P/E: 22.8, D/E: 95.3%, kladné FCF)",
         "Zdravá sleva -14.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($31.53) drží nad SMA 200 ($25.9) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 22.7 <= 24.0",
+        "Atraktivní valuace P/E 22.8 <= 24.0",
         "Výrazná sleva v optimální zóně -14.3%",
         "Stabilní/rostoucí tržby (+4.1% YoY)"
       ],
@@ -2562,8 +2562,8 @@
       "name": "Diamondback Energy",
       "sector": "Energy",
       "price": 174.95,
-      "pe": 23.08,
-      "forward_pe": 8.44,
+      "pe": 23.55,
+      "forward_pe": 8.38,
       "debt_to_equity": 29.3,
       "rev_growth_pct": 32.0,
       "profit_margin_pct": 11.6,
@@ -2580,9 +2580,9 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 23.1, D/E: 29.3%, kladné FCF)",
+        "Zdravý fundament (P/E: 23.5, D/E: 29.3%, kladné FCF)",
         "Zdravá sleva -19.3% od maxima (pásmo -5.0% až -20.0%)",
-        "Atraktivní valuace P/E 23.1 <= 24.0",
+        "Atraktivní valuace P/E 23.5 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +32.7%",
         "Stabilní/rostoucí tržby (+32.0% YoY)"
       ],
@@ -2624,11 +2624,11 @@
         "Stabilní/rostoucí tržby (+4.1% YoY)"
       ],
       "news": [
+        "Could Cheap Textron Be The Value Stock For You?",
+        "Is LMT Stock a Good Fit For Your Portfolio Risk?",
         "Midcap defense stocks: valuations and outlook for 2027",
         "GE vs. TXT: Which Aerospace & Defense Player Holds More Potential?",
-        "GE Aerospace Sees Costs Climb: Will Rising Expenses Hurt Margins?",
-        "Red Cat's $2.3B Blue Ops Pipeline: Can It Drive Revenue Growth?",
-        "Is Textron Stock Underperforming the Dow?"
+        "GE Aerospace Sees Costs Climb: Will Rising Expenses Hurt Margins?"
       ]
     },
     {
@@ -2636,8 +2636,8 @@
       "name": "Texas Roadhouse",
       "sector": "Consumer Discretionary",
       "price": 177.99,
-      "pe": 27.64,
-      "forward_pe": 24.04,
+      "pe": 27.99,
+      "forward_pe": 24.06,
       "debt_to_equity": 69.3,
       "rev_growth_pct": 9.5,
       "profit_margin_pct": 6.6,
@@ -2654,7 +2654,7 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 27.6, D/E: 69.3%, kladné FCF)",
+        "Zdravý fundament (P/E: 28.0, D/E: 69.3%, kladné FCF)",
         "Zdravá sleva -17.7% od maxima (pásmo -5.0% až -20.0%)",
         "Výrazná sleva v optimální zóně -17.7%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +19.4%",
@@ -2784,8 +2784,8 @@
       "name": "Bruker",
       "sector": "Health Care",
       "price": 59.0,
-      "pe": 24.34,
-      "forward_pe": 24.34,
+      "pe": 24.36,
+      "forward_pe": 24.36,
       "debt_to_equity": 74.1,
       "rev_growth_pct": 1.6,
       "profit_margin_pct": -3.5,
@@ -2802,7 +2802,7 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 24.3, D/E: 74.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 24.4, D/E: 74.1%, kladné FCF)",
         "Zdravá sleva -14.5% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($59.0) drží nad SMA 200 ($53.47) – dlouhodobý trend neporušen",
         "Výrazná sleva v optimální zóně -14.5%",
@@ -2821,8 +2821,8 @@
       "name": "Henry Schein",
       "sector": "Health Care",
       "price": 86.53,
-      "pe": 23.45,
-      "forward_pe": 14.46,
+      "pe": 23.71,
+      "forward_pe": 14.47,
       "debt_to_equity": 82.2,
       "rev_growth_pct": 4.0,
       "profit_margin_pct": 3.1,
@@ -2839,10 +2839,10 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 23.4, D/E: 82.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 23.7, D/E: 82.2%, kladné FCF)",
         "Zdravá sleva -6.1% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($86.53) drží nad SMA 200 ($82.44) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 23.4 <= 24.0",
+        "Atraktivní valuace P/E 23.7 <= 24.0",
         "Stabilní/rostoucí tržby (+4.0% YoY)"
       ],
       "news": [
@@ -2883,11 +2883,11 @@
         "Stabilní/rostoucí tržby (+10.8% YoY)"
       ],
       "news": [
+        "FIVE Sinks 22.8% in the Past 3 Months: Buy the Dip or Stay Cautious?",
         "The Zacks Analyst Blog Highlights Altria, J&J Snack and Ollie's Bargain",
         "3 Consumer Staple Stocks for 2027 as Sticky Inflation Tests Spending",
         "This Off-Price Retailer Keeps Winning Over Shoppers. Is the Stock Still a Buy?",
-        "AVO Q4 Earnings Meet Estimates, Sales Beat on Calavo Expansion",
-        "GIS Q2 Earnings Beat Estimates, Sales Miss Amid Cost Pressure"
+        "AVO Q4 Earnings Meet Estimates, Sales Beat on Calavo Expansion"
       ]
     },
     {
@@ -2933,7 +2933,7 @@
       "sector": "Real Estate",
       "price": 25.04,
       "pe": 23.4,
-      "forward_pe": 28.24,
+      "forward_pe": 28.37,
       "debt_to_equity": 83.2,
       "rev_growth_pct": 1.9,
       "profit_margin_pct": 34.1,
@@ -2969,7 +2969,7 @@
       "name": "STAG Industrial",
       "sector": "Real Estate",
       "price": 37.91,
-      "pe": 26.89,
+      "pe": 27.08,
       "forward_pe": 43.08,
       "debt_to_equity": 92.7,
       "rev_growth_pct": 9.4,
@@ -2987,18 +2987,18 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 26.9, D/E: 92.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 27.1, D/E: 92.7%, kladné FCF)",
         "Zdravá sleva -11.0% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($37.91) drží nad SMA 200 ($37.62) – dlouhodobý trend neporušen",
         "Výrazná sleva v optimální zóně -11.0%",
         "Stabilní/rostoucí tržby (+9.4% YoY)"
       ],
       "news": [
+        "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here’s What Happens if One Cuts",
         "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here’s What Happens if One Cuts",
         "Tower and Industrial REITs That Lagged in 2026: Are the Dividends Still Safe?",
         "A 72-Year-Old With $350,000 in Franklin Templeton, STAG Industrial and First American Financial Collects Dividends. How Safe Is Each Check?",
-        "Best REIT Stocks for 2027: 3 Dividend Payers to Check for Rate Risks",
-        "The Zacks Analyst Blog Highlights Prologis, STAG Industrial and Americold Realty Trust"
+        "Best REIT Stocks for 2027: 3 Dividend Payers to Check for Rate Risks"
       ]
     },
     {
@@ -3006,8 +3006,8 @@
       "name": "Chubb Limited",
       "sector": "Financials",
       "price": 362.98,
-      "pe": 12.72,
-      "forward_pe": 12.31,
+      "pe": 12.66,
+      "forward_pe": 12.32,
       "debt_to_equity": 32.9,
       "rev_growth_pct": 0.3,
       "profit_margin_pct": 18.1,
@@ -3031,11 +3031,11 @@
         "Stabilní/rostoucí tržby (+0.3% YoY)"
       ],
       "news": [
+        "3 Insurance Stocks That Could Benefit From Higher US Short Term Rates",
+        "Here is What to Know Beyond Why Chubb Limited (CB) is a Trending Stock",
         "CB's Proposed ASSA Deal to Expand Overseas General Insurance Business",
         "Buffett Gave Berkshire Shares, Not Cash. Should You?",
-        "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls",
-        "The Fed Isn’t Coming to Wall Street’s Rescue—3 Stocks That Could Benefit From Higher Rates",
-        "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More"
+        "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls"
       ]
     },
     {
@@ -3043,15 +3043,15 @@
       "name": "Universal Health Services",
       "sector": "Health Care",
       "price": 198.05,
-      "pe": 8.55,
-      "forward_pe": 8.61,
+      "pe": 8.17,
+      "forward_pe": 8.68,
       "debt_to_equity": 79.8,
       "rev_growth_pct": 5.3,
       "profit_margin_pct": 8.0,
       "roe_pct": 19.7,
       "target_price": 196.18,
       "upside_pct": 0.0,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 745047616,
       "rsi": 66.7,
       "sma_50": 185.18,
@@ -3061,10 +3061,10 @@
       "status": "WATCHLIST",
       "score": 85,
       "reasons": [
-        "Zdravý fundament (P/E: 8.6, D/E: 79.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 8.2, D/E: 79.8%, kladné FCF)",
         "Zdravá sleva -18.8% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($198.05) drží nad SMA 200 ($172.3) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 8.6 <= 24.0",
+        "Atraktivní valuace P/E 8.2 <= 24.0",
         "Stabilní/rostoucí tržby (+5.3% YoY)"
       ],
       "news": [
@@ -3106,11 +3106,11 @@
         "Stabilní/rostoucí tržby (+103.2% YoY)"
       ],
       "news": [
-        "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
-        "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-        "Is Nvidia Stock a Buy Right Now?",
-        "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street"
+        "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+        "In 2027, we'll become bot bosses",
+        "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+        "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy"
       ]
     },
     {
@@ -3294,11 +3294,11 @@
         "Stabilní/rostoucí tržby (+58.4% YoY)"
       ],
       "news": [
+        "Terex (TEX) Stock Could Be A Bargain At Today’s Price",
         "Can Caterpillar Stock Jump 50% From Here?",
         "S&P revises Terex outlook to positive on $1.4 billion aerials unit sale",
         "Linamar (TSX:LNR) Stock Still Looks Cheap As Its 69% Run Draws Scrutiny",
-        "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock?",
-        "Is Terex (TEX) Below Fair Value On Its Earnings Beat And Backlog Growth?"
+        "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock?"
       ]
     },
     {
@@ -3306,7 +3306,7 @@
       "name": "TechnipFMC",
       "sector": "Energy",
       "price": 62.42,
-      "pe": 19.27,
+      "pe": 19.63,
       "forward_pe": 16.41,
       "debt_to_equity": 38.9,
       "rev_growth_pct": 9.4,
@@ -3324,19 +3324,19 @@
       "status": "WATCHLIST",
       "score": 80,
       "reasons": [
-        "Zdravý fundament (P/E: 19.3, D/E: 38.9%, kladné FCF)",
+        "Zdravý fundament (P/E: 19.6, D/E: 38.9%, kladné FCF)",
         "⚠️ Hluboký propad (-22.7% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 19.3 <= 24.0",
+        "Atraktivní valuace P/E 19.6 <= 24.0",
         "Vysoká rentabilita (ROE: 38.3%, čistá marže: 12.0%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +21.2%",
         "Stabilní/rostoucí tržby (+9.4% YoY)"
       ],
       "news": [
+        "What 10 Years Without The Giants Cost IJH Owners",
         "Venture Global Inks 20-Year LNG Supply Agreement With Thailand's PTT",
-        "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
         "TC Energy Eyes Long-Term Growth With C$5.83B Pipeline Investments",
-        "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields",
-        "Baker Hughes Wins Major Long-Term Deal for Rio Grande LNG Services"
+        "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
+        "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields"
       ]
     },
     {
@@ -3344,8 +3344,8 @@
       "name": "Envista Holdings",
       "sector": "Health Care",
       "price": 23.57,
-      "pe": 6.0,
-      "forward_pe": 14.09,
+      "pe": 6.12,
+      "forward_pe": 14.11,
       "debt_to_equity": 51.4,
       "rev_growth_pct": 3.2,
       "profit_margin_pct": 22.0,
@@ -3362,19 +3362,19 @@
       "status": "WATCHLIST",
       "score": 80,
       "reasons": [
-        "Zdravý fundament (P/E: 6.0, D/E: 51.4%, kladné FCF)",
+        "Zdravý fundament (P/E: 6.1, D/E: 51.4%, kladné FCF)",
         "⚠️ Hluboký propad (-22.5% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 6.0 <= 24.0",
+        "Atraktivní valuace P/E 6.1 <= 24.0",
         "Vysoká rentabilita (ROE: 20.5%, čistá marže: 22.0%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +19.4%",
         "Stabilní/rostoucí tržby (+3.2% YoY)"
       ],
       "news": [
-        "Is This the Right Time to Add NVST Stock to Your Portfolio?",
-        "Charles River Stock Up 73.6% in a Year: What's Behind the Rally?",
-        "Is Agilent Technologies Stock Worth Keeping in Your Portfolio for Now?",
-        "Should Investors Add Bausch + Lomb Stock to Their Portfolios Now?",
-        "3 Medical Instrument Stocks for 2027 as AI Expands Diagnostic Uses"
+        "Is Envista Holdings (NVST) Below Fair Value On Cash Flow?",
+        "How Value Ratings Will Impact Envista Holdings Stock Investors",
+        "Envista Holdings (NVST) Could Be 19% Undervalued After Zacks Flagged Value Appeal",
+        "NVST or ABT: Which Is the Better Value Stock Right Now?",
+        "Are Investors Undervaluing Envista (NVST) Right Now?"
       ]
     },
     {
@@ -3382,7 +3382,7 @@
       "name": "CF Industries",
       "sector": "Materials",
       "price": 110.72,
-      "pe": 7.85,
+      "pe": 7.81,
       "forward_pe": 9.19,
       "debt_to_equity": 41.1,
       "rev_growth_pct": 12.1,
@@ -3400,9 +3400,9 @@
       "status": "WATCHLIST",
       "score": 80,
       "reasons": [
-        "Zdravý fundament (P/E: 7.9, D/E: 41.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 7.8, D/E: 41.1%, kladné FCF)",
         "⚠️ Hluboký propad (-22.0% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 7.9 <= 24.0",
+        "Atraktivní valuace P/E 7.8 <= 24.0",
         "Vysoká rentabilita (ROE: 30.9%, čistá marže: 27.5%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +17.9%",
         "Stabilní/rostoucí tržby (+12.1% YoY)"
@@ -3420,7 +3420,7 @@
       "name": "Graco Inc.",
       "sector": "Industrials",
       "price": 71.12,
-      "pe": 22.94,
+      "pe": 23.02,
       "forward_pe": 20.57,
       "debt_to_equity": 6.7,
       "rev_growth_pct": 7.9,
@@ -3438,9 +3438,9 @@
       "status": "WATCHLIST",
       "score": 80,
       "reasons": [
-        "Zdravý fundament (P/E: 22.9, D/E: 6.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 23.0, D/E: 6.7%, kladné FCF)",
         "⚠️ Hluboký propad (-25.7% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 22.9 <= 24.0",
+        "Atraktivní valuace P/E 23.0 <= 24.0",
         "Vysoká rentabilita (ROE: 20.4%, čistá marže: 22.4%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +17.1%",
         "Stabilní/rostoucí tržby (+7.9% YoY)"
@@ -3497,7 +3497,7 @@
       "sector": "Health Care",
       "price": 106.63,
       "pe": 27.41,
-      "forward_pe": 11.89,
+      "forward_pe": 11.9,
       "debt_to_equity": 60.2,
       "rev_growth_pct": 3.1,
       "profit_margin_pct": 9.0,
@@ -3569,7 +3569,7 @@
       "name": "Principal Financial Group",
       "sector": "Financials",
       "price": 99.48,
-      "pe": 11.13,
+      "pe": 11.08,
       "forward_pe": 9.93,
       "debt_to_equity": 39.5,
       "rev_growth_pct": 25.4,
@@ -3594,11 +3594,11 @@
         "Stabilní/rostoucí tržby (+25.4% YoY)"
       ],
       "news": [
+        "Hackers Talk Their Way Into His 401(k) at 63 and Walk Out With $750,000. No Federal Insurance Covers It, and Getting It Back Depends on a Promise His Plan Never Put in Writing",
         "Principal Financial Group (PFG) Stock Still Looks Undervalued After Its 64% Run",
         "Principal Financial Group (PFG) Just Gave Investors Something To Think About",
         "Voya's Gallagher Deal Targets Business Owners With POLI Solutions",
-        "Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow",
-        "Principal Financial Group Has Taken a Hit, But is Still Ticking - What's the Best PFG Play?"
+        "Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow"
       ]
     },
     {
@@ -3707,11 +3707,11 @@
         "Stabilní/rostoucí tržby (+3.0% YoY)"
       ],
       "news": [
+        "3 Insurance Stocks That Could Benefit From Higher US Short Term Rates",
         "Why Progressive (PGR) Outpaced the Stock Market Today",
         "Progressive (PGR) Ascends While Market Falls: Some Facts to Note",
         "The Fed Isn’t Coming to Wall Street’s Rescue—3 Stocks That Could Benefit From Higher Rates",
-        "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
-        "Progressive's $1.2 Billion Pet Insurance Bet Is About More Than Pets"
+        "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980"
       ]
     },
     {
@@ -3793,7 +3793,7 @@
       "name": "Trane Technologies",
       "sector": "Industrials",
       "price": 397.33,
-      "pe": 27.84,
+      "pe": 27.61,
       "forward_pe": 22.42,
       "debt_to_equity": 46.2,
       "rev_growth_pct": 17.7,
@@ -3811,18 +3811,18 @@
       "status": "WATCHLIST",
       "score": 75,
       "reasons": [
-        "Zdravý fundament (P/E: 27.8, D/E: 46.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 27.6, D/E: 46.2%, kladné FCF)",
         "⚠️ Hluboký propad (-21.5% z max). Pozor na padající nůž.",
         "Vysoká rentabilita (ROE: 36.9%, čistá marže: 13.6%)",
         "Konsenzus Wall Street indikuje silný růstový potenciál +25.6%",
         "Stabilní/rostoucí tržby (+17.7% YoY)"
       ],
       "news": [
+        "3 Ways to Invest in the Industrials Sector’s Next Wave of Growth",
         "Trane Turns Up the Heat With a $6.75 Billion Bet on Data Center Cooling",
         "Quote of the week: Trane CFO",
         "Trane Stock Is 21% Off Its High as It Makes a $6.75 Billion Data-Center Cooling Deal",
-        "Total Metals Corp. (TSX-V: TT) Closes Second Tranche of Private Placement and Approves New Equity Incentive Plan",
-        "Retirees Who Bought Trane 10 Years Ago Turned $10,000 Into $76,000. Kyle Grieve Says the Cash Flow Is Why"
+        "Total Metals Corp. (TSX-V: TT) Closes Second Tranche of Private Placement and Approves New Equity Incentive Plan"
       ]
     },
     {
@@ -4008,11 +4008,11 @@
         "⚠️ Klesající tržby (-18.2% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+        "3 US Dividend Stocks Built For Higher Rates",
         "Is Cincinnati Financial (CINF) Too Expensive for Its Capital Returns?",
         "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
-        "Is Cincinnati Financial Stock Outperforming the Dow?",
-        "U.S. Bancorp vs. Cincinnati Financial: Which Dividend Stock Pays You More in 10 Years?",
-        "The Average Savings Account Pays Just 0.39%. These 6 Dividend Stocks Pay More"
+        "Is Cincinnati Financial Stock Outperforming the Dow?"
       ]
     },
     {
@@ -4020,7 +4020,7 @@
       "name": "Brown–Forman",
       "sector": "Consumer Staples",
       "price": 27.75,
-      "pe": 18.14,
+      "pe": 17.79,
       "forward_pe": 16.5,
       "debt_to_equity": 62.2,
       "rev_growth_pct": -2.0,
@@ -4038,10 +4038,10 @@
       "status": "WATCHLIST",
       "score": 75,
       "reasons": [
-        "Zdravý fundament (P/E: 18.1, D/E: 62.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.8, D/E: 62.2%, kladné FCF)",
         "Zdravá sleva -12.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($27.75) drží nad SMA 200 ($27.27) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 18.1 <= 24.0",
+        "Atraktivní valuace P/E 17.8 <= 24.0",
         "Vysoká rentabilita (ROE: 17.4%, čistá marže: 18.4%)",
         "Výrazná sleva v optimální zóně -12.3%",
         "⚠️ Klesající tržby (-2.0% YoY) – narušený růstový profil"
@@ -4084,11 +4084,11 @@
         "Stabilní/rostoucí tržby (+4.0% YoY)"
       ],
       "news": [
-        "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
-        "How Many Shares of Procter & Gamble or Clorox Pay $1,000 a Month in Dividends?",
-        "METR report finds Anthropic struggling to monitor its AI agents",
-        "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?",
-        "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years"
+        "Will Kimberly-Clark's Premium-Focused Strategy Deliver in 2027?",
+        "Better Dividend Stock for Retirees: Nike vs. Procter & Gamble",
+        "What Is Drawing Fresh Attention To Procter & Gamble (PG)?",
+        "The Bet Behind Procter & Gamble (PG)'s Rally",
+        "Is Procter & Gamble Stock a Buy Before 2027?"
       ]
     },
     {
@@ -4096,8 +4096,8 @@
       "name": "CME Group",
       "sector": "Financials",
       "price": 321.96,
-      "pe": 25.8,
-      "forward_pe": 24.32,
+      "pe": 25.92,
+      "forward_pe": 24.31,
       "debt_to_equity": 14.5,
       "rev_growth_pct": 13.0,
       "profit_margin_pct": 63.5,
@@ -4114,18 +4114,18 @@
       "status": "WATCHLIST",
       "score": 75,
       "reasons": [
-        "Zdravý fundament (P/E: 25.8, D/E: 14.5%, kladné FCF)",
+        "Zdravý fundament (P/E: 25.9, D/E: 14.5%, kladné FCF)",
         "Kvalitní firma čekající na slevu alespoň 5% (nyní -2.2%)",
         "Cena ($321.96) drží nad SMA 200 ($282.57) – dlouhodobý trend neporušen",
         "Vysoká rentabilita (ROE: 16.1%, čistá marže: 63.5%)",
         "Stabilní/rostoucí tržby (+13.0% YoY)"
       ],
       "news": [
+        "US Equity Investors to Focus on Fed Meeting Minutes, China's Response to Trump's Acquiescing to Chip Controls This Week",
+        "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
+        "An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares?",
         "CME Group (CME), What Is Behind The Fresh Attention?",
-        "What Could Still Derail Coinbase Stock?",
-        "BC-Lumber Futures",
-        "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
-        "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike"
+        "What Could Still Derail Coinbase Stock?"
       ]
     },
     {
@@ -4235,11 +4235,11 @@
         "⚠️ Klesající tržby (-0.5% YoY) – narušený růstový profil"
       ],
       "news": [
+        "He Loses His House to Fire at 81, and His Reverse Mortgage Lender Holds On to the $480,000 Insurance Check. Twelve Months in Assisted Living and the Loan Comes Due",
+        "3 Insurance Stocks That Could Benefit From Higher US Short Term Rates",
         "Travelers (TRV) Stock Could Be 48% Undervalued After Cyber Insurance Push",
         "P&C insurance outlook and Allstate: peak profits as pricing softens",
-        "Berkshire Buys More Delta Shares: What Makes the Airline Stand Out?",
-        "Retirees Who Own Allstate Have Watched the Dividend Triple in 10 Years. Now It’s Buying Back $5 Billion of Stock",
-        "Travelers' Technology Investments Strengthen Cyber Insurance Business"
+        "Berkshire Buys More Delta Shares: What Makes the Airline Stand Out?"
       ]
     },
     {
@@ -4247,7 +4247,7 @@
       "name": "Dolby",
       "sector": "Information Technology",
       "price": 50.71,
-      "pe": 18.85,
+      "pe": 18.37,
       "forward_pe": 11.18,
       "debt_to_equity": 1.8,
       "rev_growth_pct": 21.7,
@@ -4265,9 +4265,9 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 18.9, D/E: 1.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 18.4, D/E: 1.8%, kladné FCF)",
         "⚠️ Hluboký propad (-27.5% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 18.9 <= 24.0",
+        "Atraktivní valuace P/E 18.4 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +41.3%",
         "Stabilní/rostoucí tržby (+21.7% YoY)"
       ],
@@ -4358,8 +4358,8 @@
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
       "price": 193.74,
-      "pe": 22.79,
-      "forward_pe": 21.5,
+      "pe": 22.42,
+      "forward_pe": 21.51,
       "debt_to_equity": 71.1,
       "rev_growth_pct": 11.7,
       "profit_margin_pct": 10.9,
@@ -4376,9 +4376,9 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 22.8, D/E: 71.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 22.4, D/E: 71.1%, kladné FCF)",
         "⚠️ Hluboký propad (-24.6% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 22.8 <= 24.0",
+        "Atraktivní valuace P/E 22.4 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +36.3%",
         "Stabilní/rostoucí tržby (+11.7% YoY)"
       ],
@@ -4420,11 +4420,11 @@
         "Stabilní/rostoucí tržby (+5.4% YoY)"
       ],
       "news": [
+        "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+        "BP or CVS: The One Dividend Stock I’d Hold for the Next 20 Years",
         "CVS Health (CVS) Rises Higher Than Market: Key Facts",
         "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
-        "CVS Health (CVS) Stock Looks Like A Bargain On Current Earnings",
-        "Is CVS open on Christmas?",
-        "CVS Health (CVS) Backs New Medicare Coverage For Pharmacist Services"
+        "CVS Health (CVS) Stock Looks Like A Bargain On Current Earnings"
       ]
     },
     {
@@ -4432,7 +4432,7 @@
       "name": "Permian Resources",
       "sector": "Energy",
       "price": 20.69,
-      "pe": 10.5,
+      "pe": 10.61,
       "forward_pe": 7.53,
       "debt_to_equity": 26.3,
       "rev_growth_pct": 48.1,
@@ -4450,9 +4450,9 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 10.5, D/E: 26.3%, kladné FCF)",
+        "Zdravý fundament (P/E: 10.6, D/E: 26.3%, kladné FCF)",
         "⚠️ Hluboký propad (-20.6% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 10.5 <= 24.0",
+        "Atraktivní valuace P/E 10.6 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +35.5%",
         "Stabilní/rostoucí tržby (+48.1% YoY)"
       ],
@@ -4494,11 +4494,11 @@
         "Stabilní/rostoucí tržby (+29.0% YoY)"
       ],
       "news": [
+        "Chord Energy (CHRD) Stock Looks Undervalued As Its 57% Five Year Return Builds",
         "NOG Stock Declines 13% in 3 Months: What Should Investors Do?",
         "Chord Energy Corp. (CHRD) Divests Marcellus Assets to Focus on Core Williston Basin Acreage",
         "Are Investors Undervaluing Chord Energy Corporation (CHRD) Right Now?",
-        "Chord Energy (CHRD) Stock Gets Fair Value Trim As Analysts Weigh Cost Pressures",
-        "Chord Energy (CHRD) Stock Looks Reasonable Following Its 49% 5 Year Return"
+        "Chord Energy (CHRD) Stock Gets Fair Value Trim As Analysts Weigh Cost Pressures"
       ]
     },
     {
@@ -4507,7 +4507,7 @@
       "sector": "Energy",
       "price": 86.14,
       "pe": 7.43,
-      "forward_pe": 11.74,
+      "forward_pe": 11.9,
       "debt_to_equity": 23.9,
       "rev_growth_pct": 11.6,
       "profit_margin_pct": 21.3,
@@ -4531,11 +4531,11 @@
         "Stabilní/rostoucí tržby (+11.6% YoY)"
       ],
       "news": [
+        "Is Expand Energy Stock Underperforming the Nasdaq?",
         "Expand Energy (EXE) Stock May Be A Bargain As Board LNG News Lands",
         "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
         "How Should Investors Play Expand Energy After a 24.6% YTD Decline?",
-        "Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?",
-        "Talen Energy Corporation (TLN) Up 18.1% Since Last Earnings Report: Can It Continue?"
+        "Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?"
       ]
     },
     {
@@ -4543,7 +4543,7 @@
       "name": "Occidental Petroleum",
       "sector": "Energy",
       "price": 52.54,
-      "pe": 11.5,
+      "pe": 11.7,
       "forward_pe": 10.17,
       "debt_to_equity": 28.8,
       "rev_growth_pct": 19.0,
@@ -4561,18 +4561,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 11.5, D/E: 28.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 11.7, D/E: 28.8%, kladné FCF)",
         "⚠️ Hluboký propad (-22.1% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 11.5 <= 24.0",
+        "Atraktivní valuace P/E 11.7 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +32.3%",
         "Stabilní/rostoucí tržby (+19.0% YoY)"
       ],
       "news": [
+        "Occidental Hits $10 Billion Debt Goal Early",
+        "Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?",
+        "Occidental Petroleum Stock is Up - How to Play OXY's Rebound",
         "Occidental Petroleum (OXY) Rises Higher Than Market: Key Facts",
-        "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000",
-        "Here’s What Drove Occidental Petroleum’s (OXY) Outperformance",
-        "Should You Buy OXY For Its Free Cash Flow?",
-        "Here is What to Know Beyond Why Occidental Petroleum Corporation (OXY) is a Trending Stock"
+        "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000"
       ]
     },
     {
@@ -4580,8 +4580,8 @@
       "name": "Schlumberger",
       "sector": "Energy",
       "price": 47.03,
-      "pe": 22.08,
-      "forward_pe": 15.34,
+      "pe": 22.83,
+      "forward_pe": 15.28,
       "debt_to_equity": 47.1,
       "rev_growth_pct": 5.8,
       "profit_margin_pct": 8.4,
@@ -4598,18 +4598,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 22.1, D/E: 47.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 22.8, D/E: 47.1%, kladné FCF)",
         "⚠️ Hluboký propad (-22.2% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 22.1 <= 24.0",
+        "Atraktivní valuace P/E 22.8 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +31.2%",
         "Stabilní/rostoucí tržby (+5.8% YoY)"
       ],
       "news": [
+        "Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?",
         "SLB (SLB) Outpaces Stock Market Gains: What You Should Know",
         "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields",
         "SLB (SLB) Rises As Market Takes a Dip: Key Facts",
-        "What Makes SLB N.V. (SLB) an Investment Bet?",
-        "SLB Wins Venezuela Contracts: Chevron JV Awards Support Future Growth"
+        "What Makes SLB N.V. (SLB) an Investment Bet?"
       ]
     },
     {
@@ -4617,7 +4617,7 @@
       "name": "First American Financial Corporation",
       "sector": "Financials",
       "price": 59.95,
-      "pe": 8.46,
+      "pe": 8.44,
       "forward_pe": 8.87,
       "debt_to_equity": 47.2,
       "rev_growth_pct": 5.3,
@@ -4625,7 +4625,7 @@
       "roe_pct": 13.7,
       "target_price": 78.4,
       "upside_pct": 30.8,
-      "analyst_consensus": "STRONG_BUY",
+      "analyst_consensus": "NONE",
       "fcf": 1169037440,
       "rsi": 44.5,
       "sma_50": 63.44,
@@ -4635,18 +4635,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 8.5, D/E: 47.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 8.4, D/E: 47.2%, kladné FCF)",
         "⚠️ Hluboký propad (-24.9% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 8.5 <= 24.0",
+        "Atraktivní valuace P/E 8.4 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +30.8%",
         "Stabilní/rostoucí tržby (+5.3% YoY)"
       ],
       "news": [
+        "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here’s What Happens if One Cuts",
         "A 72-Year-Old With $350,000 in Franklin Templeton, STAG Industrial and First American Financial Collects Dividends. How Safe Is Each Check?",
         "What First American Financial Stock Watchlist Activity Means For Shareholders",
         "Implied Volatility Surging for First American Stock Options",
-        "First American Financial (FAF) Pressured by Rate Surge Despite Earnings Expansion",
-        "Can FAF's Investment Returns Support Sustained Earnings Growth?"
+        "First American Financial (FAF) Pressured by Rate Surge Despite Earnings Expansion"
       ]
     },
     {
@@ -4728,7 +4728,7 @@
       "name": "Emcor",
       "sector": "Industrials",
       "price": 690.09,
-      "pe": 20.04,
+      "pe": 19.78,
       "forward_pe": 16.81,
       "debt_to_equity": 13.2,
       "rev_growth_pct": 28.8,
@@ -4746,18 +4746,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 20.0, D/E: 13.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 19.8, D/E: 13.2%, kladné FCF)",
         "⚠️ Hluboký propad (-27.5% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 20.0 <= 24.0",
+        "Atraktivní valuace P/E 19.8 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +24.4%",
         "Stabilní/rostoucí tržby (+28.8% YoY)"
       ],
       "news": [
+        "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
         "EMCOR Group (EME) Stock May Be Undervalued On Current Earnings",
         "EMCOR Group (EME), Is There More To Its Latest Update?",
         "Are Construction Stocks Lagging  EMCOR Group (EME) This Year?",
-        "How Is EMCOR Group’s Stock Performance Compared to Other Industrial Stocks",
-        "Can EMCOR Turn $797M in Quarterly Cash Flow Into Shareholder Value?"
+        "How Is EMCOR Group’s Stock Performance Compared to Other Industrial Stocks"
       ]
     },
     {
@@ -4840,7 +4840,7 @@
       "name": "Vici Properties",
       "sector": "Real Estate",
       "price": 24.09,
-      "pe": 11.15,
+      "pe": 11.26,
       "forward_pe": 8.11,
       "debt_to_equity": 60.5,
       "rev_growth_pct": 5.8,
@@ -4858,18 +4858,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 11.2, D/E: 60.5%, kladné FCF)",
+        "Zdravý fundament (P/E: 11.3, D/E: 60.5%, kladné FCF)",
         "⚠️ Hluboký propad (-21.0% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 11.2 <= 24.0",
+        "Atraktivní valuace P/E 11.3 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +21.5%",
         "Stabilní/rostoucí tržby (+5.8% YoY)"
       ],
       "news": [
+        "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
         "My Top Dividend Stocks to Buy for 2027",
         "Just $8,000 In Each of These 4 Dividend Stocks Could Generate Over $2,500 a Year",
         "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
-        "How to Build $1,250 a Month in Dividend Income With 3 Real Estate Stocks, Including a Casino Landlord",
-        "3 High Dividend Stocks Investors Are Watching As Bond Yields Stay Near 5%"
+        "How to Build $1,250 a Month in Dividend Income With 3 Real Estate Stocks, Including a Casino Landlord"
       ]
     },
     {
@@ -4914,8 +4914,8 @@
       "name": "Steel Dynamics",
       "sector": "Materials",
       "price": 222.76,
-      "pe": 16.45,
-      "forward_pe": 9.33,
+      "pe": 16.53,
+      "forward_pe": 9.04,
       "debt_to_equity": 45.1,
       "rev_growth_pct": 34.8,
       "profit_margin_pct": 8.8,
@@ -5050,11 +5050,11 @@
         "Stabilní/rostoucí tržby (+10.8% YoY)"
       ],
       "news": [
+        "3 US Defense Stocks With Federal Revenue That Could Hold Up Better",
         "Midcap defense stocks: valuations and outlook for 2027",
         "Huntington Ingalls Stock: Is HII Outperforming the Industrial Sector?",
         "Red Cat's $2.3B Blue Ops Pipeline: Can It Drive Revenue Growth?",
-        "When Congress Cut Defense, Lockheed Returned 92%",
-        "3 Defense Stocks for Investors Watching US National Security Spending"
+        "When Congress Cut Defense, Lockheed Returned 92%"
       ]
     },
     {
@@ -5099,8 +5099,8 @@
       "name": "Northrop Grumman",
       "sector": "Industrials",
       "price": 582.24,
-      "pe": 18.38,
-      "forward_pe": 19.44,
+      "pe": 17.92,
+      "forward_pe": 19.45,
       "debt_to_equity": 93.1,
       "rev_growth_pct": 6.7,
       "profit_margin_pct": 10.4,
@@ -5117,18 +5117,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 18.4, D/E: 93.1%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.9, D/E: 93.1%, kladné FCF)",
         "⚠️ Hluboký propad (-24.8% z max). Pozor na padající nůž.",
         "Cena ($582.24) drží nad SMA 200 ($562.73) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 18.4 <= 24.0",
+        "Atraktivní valuace P/E 17.9 <= 24.0",
         "Stabilní/rostoucí tržby (+6.7% YoY)"
       ],
       "news": [
-        "Why Northrop Grumman Fans Could Look To ETFs After Moon Base News",
-        "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
-        "Momentus Stock Down Nearly 76% in a Year: Should You Buy the Dip?",
-        "Ondas Secures $60M European Defense Contract: Can It Accelerate Growth?",
-        "Can RTX's GM Defense Deal Accelerate Tomahawk Production?"
+        "GE Aerospace's Best Growth Is In Engines Already Flying",
+        "Lockheed Martin and RTX Rise After US Strikes on Cuba",
+        "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
+        "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+        "Why Northrop Grumman Fans Could Look To ETFs After Moon Base News"
       ]
     },
     {
@@ -5161,11 +5161,11 @@
         "Stabilní/rostoucí tržby (+46.5% YoY)"
       ],
       "news": [
+        "A $129 Billion Hedge Fund Has $4.9 Billion, 31% of Its Stock Portfolio, in Phillips 66",
         "How Reinvesting Valero Energy (VLO) Dividends Increased Quarterly Income by 16% Without a Dividend Hike",
         "How Investors Are Reacting To Valero Energy (VLO) EV Driven Fuel Demand Pressure",
         "EVs and Plug-In Hybrids Now Displace “About 1.5 Million Barrels a Day,” per Javier Blas. That’s a Problem for Exxon",
-        "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return",
-        "Why the Market Dipped But Valero Energy (VLO) Gained Today"
+        "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return"
       ]
     },
     {
@@ -5173,8 +5173,8 @@
       "name": "Accenture",
       "sector": "Information Technology",
       "price": 225.76,
-      "pe": 15.44,
-      "forward_pe": 14.41,
+      "pe": 16.03,
+      "forward_pe": 14.42,
       "debt_to_equity": 43.0,
       "rev_growth_pct": 3.7,
       "profit_margin_pct": 11.5,
@@ -5191,18 +5191,18 @@
       "status": "WATCHLIST",
       "score": 70,
       "reasons": [
-        "Zdravý fundament (P/E: 15.4, D/E: 43.0%, kladné FCF)",
+        "Zdravý fundament (P/E: 16.0, D/E: 43.0%, kladné FCF)",
         "⚠️ Hluboký propad (-22.4% z max). Pozor na padající nůž.",
         "Cena ($225.76) drží nad SMA 200 ($192.05) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 15.4 <= 24.0",
+        "Atraktivní valuace P/E 16.0 <= 24.0",
         "Stabilní/rostoucí tržby (+3.7% YoY)"
       ],
       "news": [
+        "Accenture Says Currency Alone Lowered Its Profit Forecast",
+        "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
         "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
         "Earnings Hold Firm Could Be A Game Changer For Accenture (ACN)",
-        "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?",
-        "The Open Question Under Accenture's Stock Price",
-        "What Must Be True To Buy IBM Stock Now?"
+        "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?"
       ]
     },
     {
@@ -5235,11 +5235,11 @@
         "Stabilní/rostoucí tržby (+12.9% YoY)"
       ],
       "news": [
-        "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
-        "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
-        "3 Dividend Aristocrats to Buy for Sustainable Payout Growth in 2027",
-        "These 3 Blue Chip Stocks Have Different Growth Drivers – But Morningstar Thinks They Are Undervalued Heading Into 2027",
-        "How to Build $450 a Month in Dividend Income With 3 Industrial Stocks That Raise Every Year"
+        "Could Cheap Textron Be The Value Stock For You?",
+        "AMD's Lisa Su Tops Our Ranking Of Women CEOs",
+        "Electric Boat smashing records, driving economy as federal watchdog pushes for faster sub production",
+        "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+        "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash"
       ]
     },
     {
@@ -5272,11 +5272,11 @@
         "Stabilní/rostoucí tržby (+5.9% YoY)"
       ],
       "news": [
+        "A $300,000 Portfolio in Newell Brands, T. Rowe Price and Avista Pays $15,984 a Year in Dividends. Here’s What Happens if One Cuts",
+        "3 US Dividend Stocks Built For Higher Rates",
         "T. Rowe Price (TROW) Outperforms Broader Market: What You Need to Know",
         "A 67-Year-Old With $350,000 in T. Rowe Price, Verizon and Realty Income Collects $1,596 a Month in Dividends. How Safe Is Each Check?",
-        "A $1,200,000 Portfolio in Avista, Realty Income and T. Rowe Price Yields Nearly 5.5% in Dividends. Here’s What Happens if One Cuts",
-        "Is T. Rowe Price Institutional Small-Cap Stock (TRSSX) a Strong Mutual Fund Pick Right Now?",
-        "Mom Has Dementia and a $400,000 IRA. Her Daughter Holds Her Power of Attorney, but Unless One Clause Covers Retirement Accounts, the Custodian Won’t Let Her Convert a Dollar"
+        "A $1,200,000 Portfolio in Avista, Realty Income and T. Rowe Price Yields Nearly 5.5% in Dividends. Here’s What Happens if One Cuts"
       ]
     },
     {
@@ -5309,11 +5309,11 @@
         "Stabilní/rostoucí tržby (+11.2% YoY)"
       ],
       "news": [
+        "AMD's Lisa Su Tops Our Ranking Of Women CEOs",
         "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
         "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
         "The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",
-        "4 Apparel & Footwear Stocks to Purchase for Growth in 2027",
-        "4 Retail Stocks to Ride the Brand-Driven Growth Wave in 2027"
+        "4 Apparel & Footwear Stocks to Purchase for Growth in 2027"
       ]
     },
     {
@@ -5359,7 +5359,7 @@
       "sector": "Financials",
       "price": 74.86,
       "pe": 15.83,
-      "forward_pe": 15.44,
+      "forward_pe": 15.43,
       "debt_to_equity": 32.2,
       "rev_growth_pct": -0.8,
       "profit_margin_pct": 12.5,
@@ -5421,11 +5421,11 @@
         "Stabilní/rostoucí tržby (+11.2% YoY)"
       ],
       "news": [
-        "Warren Buffett Left His Omaha Staff $100,000 Each. Nebraska Would Normally Tax Those Gifts at 15%, but One Line in His Will Covers the Bill",
-        "Data Center Load Could “Grow by 50% or More” at Berkshire’s Iowa Utility. Berkshire Has an AI Play After All",
-        "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
-        "Why English Capital’s $682,689 Berkshire Hathaway Class B Stake Tells Only Part of the Story",
-        "Billionaire Warren Buffett's CEO Era Comes to an End"
+        "Google Stock: Is A Vote Worth 1.3% More?",
+        "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
+        "Berkshire Hathaway's 9 Core Stock Holdings Paid It $2.5 Billion in Dividends Last Year, a 10% Yield on What It Bought Them For",
+        "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, “I Wouldn’t Want to Make More Than My Boss”",
+        "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027."
       ]
     },
     {
@@ -5433,7 +5433,7 @@
       "name": "Applied Industrial Technologies",
       "sector": "Industrials",
       "price": 294.11,
-      "pe": 26.5,
+      "pe": 26.05,
       "forward_pe": 22.21,
       "debt_to_equity": 15.0,
       "rev_growth_pct": 7.6,
@@ -5451,7 +5451,7 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 26.5, D/E: 15.0%, kladné FCF)",
+        "Zdravý fundament (P/E: 26.1, D/E: 15.0%, kladné FCF)",
         "⚠️ Hluboký propad (-21.5% z max). Pozor na padající nůž.",
         "Konsenzus Wall Street indikuje silný růstový potenciál +29.2%",
         "Stabilní/rostoucí tržby (+7.6% YoY)"
@@ -5505,8 +5505,8 @@
       "name": "Voya Financial",
       "sector": "Financials",
       "price": 89.62,
-      "pe": 14.39,
-      "forward_pe": 7.91,
+      "pe": 14.18,
+      "forward_pe": 7.9,
       "debt_to_equity": 79.5,
       "rev_growth_pct": -4.8,
       "profit_margin_pct": 7.8,
@@ -5523,9 +5523,9 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 14.4, D/E: 79.5%, kladné FCF)",
+        "Zdravý fundament (P/E: 14.2, D/E: 79.5%, kladné FCF)",
         "Zdravá sleva -16.1% od maxima (pásmo -5.0% až -20.0%)",
-        "Atraktivní valuace P/E 14.4 <= 24.0",
+        "Atraktivní valuace P/E 14.2 <= 24.0",
         "Výrazná sleva v optimální zóně -16.1%",
         "Konsenzus Wall Street indikuje silný růstový potenciál +22.7%",
         "⚠️ Klesající tržby (-4.8% YoY) – narušený růstový profil"
@@ -5641,11 +5641,11 @@
         "⚠️ Klesající tržby (-0.3% YoY) – narušený růstový profil"
       ],
       "news": [
+        "FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027",
         "Viatris Stock Is Up 57% in 2026, and Now It Has a Non-Opioid Painkiller",
         "Can HIMS Stock 2x From Here?",
         "Is Viatris Stock Outperforming the Nasdaq?",
-        "Viatris Wins FDA Approval for Non-Opioid Drug Kladglo for Acute Pain",
-        "VTRS Stock Rises After-Hours On FDA Approval For Non-Opioid Pain Relief Drug"
+        "Viatris Wins FDA Approval for Non-Opioid Drug Kladglo for Acute Pain"
       ]
     },
     {
@@ -5691,8 +5691,8 @@
       "name": "Snap-on",
       "sector": "Industrials",
       "price": 352.31,
-      "pe": 18.17,
-      "forward_pe": 16.94,
+      "pe": 18.15,
+      "forward_pe": 16.93,
       "debt_to_equity": 21.4,
       "rev_growth_pct": -0.7,
       "profit_margin_pct": 19.2,
@@ -5729,8 +5729,8 @@
       "name": "Harley-Davidson",
       "sector": "Consumer Discretionary",
       "price": 29.24,
-      "pe": 13.67,
-      "forward_pe": 13.67,
+      "pe": 13.26,
+      "forward_pe": 13.26,
       "debt_to_equity": 78.8,
       "rev_growth_pct": -19.2,
       "profit_margin_pct": -3.3,
@@ -5747,10 +5747,10 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 13.7, D/E: 78.8%, kladné FCF)",
+        "Zdravý fundament (P/E: 13.3, D/E: 78.8%, kladné FCF)",
         "Zdravá sleva -17.4% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($29.24) drží nad SMA 200 ($26.33) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 13.7 <= 24.0",
+        "Atraktivní valuace P/E 13.3 <= 24.0",
         "Výrazná sleva v optimální zóně -17.4%",
         "⚠️ Klesající tržby (-19.2% YoY) – narušený růstový profil"
       ],
@@ -5791,11 +5791,11 @@
         "Stabilní/rostoucí tržby (+14.7% YoY)"
       ],
       "news": [
+        "MarketBeat Week in Review - 12/21 - 12/25",
+        "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
         "Is Intercontinental Exchange (ICE) Priced Above Fair Value Now?",
         "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
-        "Intercontinental Exchange (ICE) Faces A Fresh Valuation Test After Its Share Plan Filing",
-        "ICE Sr. Meteorologist Dave Margolin Talks Unusually Warm, Wet Christmas Eve",
-        "Intercontinental Expands Fixed-Income Business With MarketAxess Buyout"
+        "Intercontinental Exchange (ICE) Faces A Fresh Valuation Test After Its Share Plan Filing"
       ]
     },
     {
@@ -5803,8 +5803,8 @@
       "name": "Everest Group",
       "sector": "Financials",
       "price": 403.25,
-      "pe": 8.51,
-      "forward_pe": 6.63,
+      "pe": 8.41,
+      "forward_pe": 6.64,
       "debt_to_equity": 25.2,
       "rev_growth_pct": -14.4,
       "profit_margin_pct": 11.7,
@@ -5821,10 +5821,10 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 8.5, D/E: 25.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 8.4, D/E: 25.2%, kladné FCF)",
         "Zdravá sleva -7.9% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($403.25) drží nad SMA 200 ($369.0) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 8.5 <= 24.0",
+        "Atraktivní valuace P/E 8.4 <= 24.0",
         "Výrazná sleva v optimální zóně -7.9%",
         "⚠️ Klesající tržby (-14.4% YoY) – narušený růstový profil"
       ],
@@ -5841,7 +5841,7 @@
       "name": "Autoliv",
       "sector": "Consumer Discretionary",
       "price": 119.83,
-      "pe": 14.28,
+      "pe": 14.4,
       "forward_pe": 10.48,
       "debt_to_equity": 84.5,
       "rev_growth_pct": -0.5,
@@ -5849,7 +5849,7 @@
       "roe_pct": 24.8,
       "target_price": 130.5,
       "upside_pct": 8.9,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 777124992,
       "rsi": 53.4,
       "sma_50": 118.67,
@@ -5859,10 +5859,10 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 14.3, D/E: 84.5%, kladné FCF)",
+        "Zdravý fundament (P/E: 14.4, D/E: 84.5%, kladné FCF)",
         "Zdravá sleva -9.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($119.83) drží nad SMA 200 ($117.79) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 14.3 <= 24.0",
+        "Atraktivní valuace P/E 14.4 <= 24.0",
         "Výrazná sleva v optimální zóně -9.3%",
         "⚠️ Klesající tržby (-0.5% YoY) – narušený růstový profil"
       ],
@@ -5879,7 +5879,7 @@
       "name": "RenaissanceRe",
       "sector": "Financials",
       "price": 330.15,
-      "pe": 9.57,
+      "pe": 9.44,
       "forward_pe": 7.79,
       "debt_to_equity": 12.4,
       "rev_growth_pct": -47.1,
@@ -5897,10 +5897,10 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 9.6, D/E: 12.4%, kladné FCF)",
+        "Zdravý fundament (P/E: 9.4, D/E: 12.4%, kladné FCF)",
         "Zdravá sleva -9.3% od maxima (pásmo -5.0% až -20.0%)",
         "Cena ($330.15) drží nad SMA 200 ($318.91) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 9.6 <= 24.0",
+        "Atraktivní valuace P/E 9.4 <= 24.0",
         "Výrazná sleva v optimální zóně -9.3%",
         "⚠️ Klesající tržby (-47.1% YoY) – narušený růstový profil"
       ],
@@ -5943,11 +5943,11 @@
         "⚠️ Klesající tržby (-6.1% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
+        "Charter Stock Is Up 23% Since Its CEO Waved Off Starlink",
         "Is It Too Late To Buy Verizon Stock?",
         "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
-        "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
-        "Could You Have Seen Charter Stock's Run Coming?",
-        "Comcast Corporation (CMCSA) Is a Trending Stock: Facts to Know Before Betting on It"
+        "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield"
       ]
     },
     {
@@ -5981,11 +5981,11 @@
         "⚠️ Klesající tržby (-2.3% YoY) – narušený růstový profil"
       ],
       "news": [
+        "5 Stocks That Historically Rally After Christmas",
         "Is Camden Property Stock Underperforming the S&P 500?",
         "Real Estate Billionaire Barry Sternlicht’s Firm Cut Three REIT Holdings While Exiting Two Others",
         "3 REIT Stocks for Higher Rental Demand as Homeownership Gets Harder",
-        "A $1,500,000 Portfolio in Camden Property Trust, Spire and PepsiCo Pays $65,237 a Year in Dividends. Here’s What Happens if One Cuts",
-        "4 Apartment REITs That Lagged the Market, and Whether Their Payouts Hold"
+        "A $1,500,000 Portfolio in Camden Property Trust, Spire and PepsiCo Pays $65,237 a Year in Dividends. Here’s What Happens if One Cuts"
       ]
     },
     {
@@ -6019,11 +6019,11 @@
         "⚠️ Klesající tržby (-2.0% YoY) – narušený růstový profil"
       ],
       "news": [
-        "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here’s What Happens if One Cuts",
-        "How Big Could General Mills Stock's Next Fall Be?",
-        "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
-        "Rethink Promotes 3 Creatives To Senior Management",
-        "Retirees Chasing Kraft Heinz’s 6.9% Yield Should Know the Stock Has Lost Half Its Value in 10 Years"
+        "Kraft Heinz or Dominion: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+        "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027.",
+        "Better Dividend Stock for Retirees: Devon Energy vs. Kraft Heinz",
+        "Kraft Heinz (KHC) Stock May Be A Bargain Despite $700 Million Reinvestment",
+        "What Is Behind Kraft Heinz (KHC) Stock's Latest Move?"
       ]
     },
     {
@@ -6031,7 +6031,7 @@
       "name": "FTI Consulting",
       "sector": "Industrials",
       "price": 207.39,
-      "pe": 26.22,
+      "pe": 25.83,
       "forward_pe": 18.62,
       "debt_to_equity": 82.2,
       "rev_growth_pct": 5.9,
@@ -6049,17 +6049,17 @@
       "status": "WATCHLIST",
       "score": 65,
       "reasons": [
-        "Zdravý fundament (P/E: 26.2, D/E: 82.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 25.8, D/E: 82.2%, kladné FCF)",
         "Kvalitní firma čekající na slevu alespoň 5% (nyní -4.7%)",
         "Cena ($207.39) drží nad SMA 200 ($166.61) – dlouhodobý trend neporušen",
         "Stabilní/rostoucí tržby (+5.9% YoY)"
       ],
       "news": [
+        "Are Investors Undervaluing FTI Consulting (FCN) Right Now?",
         "Is BlackSky Technology (BKSY) Stock Outpacing Its Business Services Peers This Year?",
         "David Jones to shut four more stores as administrators weigh bids – report",
         "FTI Consulting (FCN) Appoints Three Senior Managing Directors For Middle East And Berlin Push",
-        "Is FTI Consulting (FCN) Priced Right For Its Cash Flow?",
-        "FTI Consulting (FCN) Lands Bamboo Role, Is The Stock Already Above Fair Value?"
+        "Is FTI Consulting (FCN) Priced Right For Its Cash Flow?"
       ]
     },
     {
@@ -6103,7 +6103,7 @@
       "name": "Oshkosh",
       "sector": "Industrials",
       "price": 140.71,
-      "pe": 17.39,
+      "pe": 17.79,
       "forward_pe": 11.43,
       "debt_to_equity": 24.2,
       "rev_growth_pct": 5.7,
@@ -6121,9 +6121,9 @@
       "status": "WATCHLIST",
       "score": 60,
       "reasons": [
-        "Zdravý fundament (P/E: 17.4, D/E: 24.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.8, D/E: 24.2%, kladné FCF)",
         "⚠️ Hluboký propad (-22.0% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 17.4 <= 24.0",
+        "Atraktivní valuace P/E 17.8 <= 24.0",
         "Stabilní/rostoucí tržby (+5.7% YoY)"
       ],
       "news": [
@@ -6176,8 +6176,8 @@
       "name": "CNX Resources",
       "sector": "Energy",
       "price": 34.99,
-      "pe": 5.73,
-      "forward_pe": 8.33,
+      "pe": 5.82,
+      "forward_pe": 8.78,
       "debt_to_equity": 50.2,
       "rev_growth_pct": -7.0,
       "profit_margin_pct": 43.4,
@@ -6194,9 +6194,9 @@
       "status": "WATCHLIST",
       "score": 60,
       "reasons": [
-        "Zdravý fundament (P/E: 5.7, D/E: 50.2%, kladné FCF)",
+        "Zdravý fundament (P/E: 5.8, D/E: 50.2%, kladné FCF)",
         "Zdravá sleva -19.8% od maxima (pásmo -5.0% až -20.0%)",
-        "Atraktivní valuace P/E 5.7 <= 24.0",
+        "Atraktivní valuace P/E 5.8 <= 24.0",
         "Vysoká rentabilita (ROE: 20.4%, čistá marže: 43.4%)",
         "⚠️ Klesající tržby (-7.0% YoY) – narušený růstový profil"
       ],
@@ -6213,8 +6213,8 @@
       "name": "Molina Healthcare",
       "sector": "Health Care",
       "price": 228.87,
-      "pe": 23.73,
-      "forward_pe": 23.73,
+      "pe": 23.69,
+      "forward_pe": 23.69,
       "debt_to_equity": 95.1,
       "rev_growth_pct": -3.5,
       "profit_margin_pct": -0.1,
@@ -6388,11 +6388,11 @@
         "⚠️ Klesající tržby (-31.0% YoY) – narušený růstový profil"
       ],
       "news": [
+        "‘They’re Not a Good Buy Even If You Had a Bunch of Money’: Ramsey to Medicaid Mom Paying for Cancer and ICU Policies",
         "Aflac Stock: 3 Key Takeaways Investors Should Know",
         "How Many Shares of Lincoln National, Aflac or Unum Pay $1,000 a Month in Dividends?",
         "Aflac (AFL) Stock May Be 35% Undervalued After CFO Change",
-        "How Investors May Respond To Aflac (AFL) CFO Succession Plan",
-        "Retirees Chasing Insurance Dividends Should Know Prudential Pays 5.1% and Aflac Pays 2.2%. Here’s What $50,000 Pays"
+        "How Investors May Respond To Aflac (AFL) CFO Succession Plan"
       ]
     },
     {
@@ -6438,7 +6438,7 @@
       "name": "Kinsale Capital Group",
       "sector": "Financials",
       "price": 407.71,
-      "pe": 17.7,
+      "pe": 17.41,
       "forward_pe": 18.63,
       "debt_to_equity": 11.7,
       "rev_growth_pct": -8.6,
@@ -6456,10 +6456,10 @@
       "status": "WATCHLIST",
       "score": 55,
       "reasons": [
-        "Zdravý fundament (P/E: 17.7, D/E: 11.7%, kladné FCF)",
+        "Zdravý fundament (P/E: 17.4, D/E: 11.7%, kladné FCF)",
         "Kvalitní firma čekající na slevu alespoň 5% (nyní -3.4%)",
         "Cena ($407.71) drží nad SMA 200 ($353.33) – dlouhodobý trend neporušen",
-        "Atraktivní valuace P/E 17.7 <= 24.0",
+        "Atraktivní valuace P/E 17.4 <= 24.0",
         "Vysoká rentabilita (ROE: 27.8%, čistá marže: 26.9%)",
         "⚠️ Klesající tržby (-8.6% YoY) – narušený růstový profil"
       ],
@@ -6477,14 +6477,14 @@
       "sector": "Real Estate",
       "price": 24.3,
       "pe": 15.09,
-      "forward_pe": 73.64,
+      "forward_pe": 60.75,
       "debt_to_equity": 98.9,
       "rev_growth_pct": -7.2,
       "profit_margin_pct": 42.9,
       "roe_pct": 11.3,
       "target_price": 27.67,
       "upside_pct": 13.9,
-      "analyst_consensus": "HOLD",
+      "analyst_consensus": "NONE",
       "fcf": 192568000,
       "rsi": 44.8,
       "sma_50": 24.88,
@@ -6512,7 +6512,7 @@
       "name": "GameStop",
       "sector": "Consumer Discretionary",
       "price": 22.22,
-      "pe": 15.32,
+      "pe": 15.99,
       "forward_pe": 15.91,
       "debt_to_equity": 38.6,
       "rev_growth_pct": -9.1,
@@ -6530,18 +6530,18 @@
       "status": "WATCHLIST",
       "score": 45,
       "reasons": [
-        "Zdravý fundament (P/E: 15.3, D/E: 38.6%, kladné FCF)",
+        "Zdravý fundament (P/E: 16.0, D/E: 38.6%, kladné FCF)",
         "⚠️ Hluboký propad (-21.5% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 15.3 <= 24.0",
+        "Atraktivní valuace P/E 16.0 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +57.5%",
         "⚠️ Klesající tržby (-9.1% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Wall Street Analysts Think GameStop (GME) Is a Good Investment: Is It?",
         "GameStop’s $4.4 Billion eBay Bet Is Underwater as eBay Stock Hits an 8-Month Low",
         "eBay (EBAY) Stock May Be Below Fair Value On Fresh Deal Funding News",
         "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
-        "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
-        "Flowers Foods Stock Costs About $5. An Activist Says It Could Trade at Several Times That Within a Few Years"
+        "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk"
       ]
     },
     {
@@ -6549,8 +6549,8 @@
       "name": "Take-Two Interactive",
       "sector": "Communication Services",
       "price": 211.25,
-      "pe": 20.3,
-      "forward_pe": 20.3,
+      "pe": 20.23,
+      "forward_pe": 20.23,
       "debt_to_equity": 79.3,
       "rev_growth_pct": -15.6,
       "profit_margin_pct": -3.8,
@@ -6567,18 +6567,18 @@
       "status": "WATCHLIST",
       "score": 45,
       "reasons": [
-        "Zdravý fundament (P/E: 20.3, D/E: 79.3%, kladné FCF)",
+        "Zdravý fundament (P/E: 20.2, D/E: 79.3%, kladné FCF)",
         "⚠️ Hluboký propad (-20.6% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 20.3 <= 24.0",
+        "Atraktivní valuace P/E 20.2 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +37.5%",
         "⚠️ Klesající tržby (-15.6% YoY) – narušený růstový profil"
       ],
       "news": [
+        "The 4 Best Entertainment Stocks to Own for 2027 After a Season of Record-Breaking Hits",
+        "AI has created a golden age of piracy",
+        "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
         "How Would You Fix Take-Two's Profit Margin?",
-        "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike",
-        "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-        "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-        "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts"
+        "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike"
       ]
     },
     {
@@ -6648,11 +6648,11 @@
         "⚠️ Klesající tržby (-0.4% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+        "Surgery Partners Receives Describes UnitedHealth as 'Likely' to be 'Superior' to HealthSpan Offer",
         "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
         "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
-        "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
-        "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery",
-        "Mark Cuban Says Hospitals are Being Turned Into ‘Subprime Lenders’ by America’s Health Insurance System: ‘If Someone Can’t Afford Their Deductible’"
+        "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold"
       ]
     },
     {
@@ -6705,7 +6705,7 @@
       "roe_pct": 15.1,
       "target_price": 54.25,
       "upside_pct": 24.9,
-      "analyst_consensus": "BUY",
+      "analyst_consensus": "NONE",
       "fcf": 2637250048,
       "rsi": 55.2,
       "sma_50": 42.51,
@@ -6734,7 +6734,7 @@
       "name": "Ingredion",
       "sector": "Consumer Staples",
       "price": 87.35,
-      "pe": 9.78,
+      "pe": 9.91,
       "forward_pe": 8.63,
       "debt_to_equity": 39.0,
       "rev_growth_pct": -1.3,
@@ -6752,18 +6752,18 @@
       "status": "WATCHLIST",
       "score": 45,
       "reasons": [
-        "Zdravý fundament (P/E: 9.8, D/E: 39.0%, kladné FCF)",
+        "Zdravý fundament (P/E: 9.9, D/E: 39.0%, kladné FCF)",
         "⚠️ Hluboký propad (-29.3% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 9.8 <= 24.0",
+        "Atraktivní valuace P/E 9.9 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +24.6%",
         "⚠️ Klesající tržby (-1.3% YoY) – narušený růstový profil"
       ],
       "news": [
-        "Crescent Energy or Ingredion: Only One Gets My Dividend Dollars for the Next 10 Years",
-        "How Many Shares of Ingredion, McCormick or J.M. Smucker Pay $1,000 a Month in Dividends?",
-        "3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates",
-        "UK uranium investor targeted in £1.5bn foreign takeover bid",
-        "UK uranium investor targeted in £1.5bn foreign takeover bid"
+        "3 Dividend Stocks That Could Benefit If Interest Rates Start Falling",
+        "A 65-Year-Old With $1,250,000 in Dominion, American Homes 4 Rent and Ingredion Collects $4,041 a Month in Dividends. How Safe Is Each Check?",
+        "Ingredion or Enterprise Products: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+        "Chevron or Ingredion: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+        "Crescent Energy or Ingredion: Only One Gets My Dividend Dollars for the Next 10 Years"
       ]
     },
     {
@@ -6771,7 +6771,7 @@
       "name": "PulteGroup",
       "sector": "Consumer Discretionary",
       "price": 113.93,
-      "pe": 12.67,
+      "pe": 12.17,
       "forward_pe": 12.11,
       "debt_to_equity": 18.4,
       "rev_growth_pct": -9.8,
@@ -6789,18 +6789,18 @@
       "status": "WATCHLIST",
       "score": 45,
       "reasons": [
-        "Zdravý fundament (P/E: 12.7, D/E: 18.4%, kladné FCF)",
+        "Zdravý fundament (P/E: 12.2, D/E: 18.4%, kladné FCF)",
         "⚠️ Hluboký propad (-21.2% z max). Pozor na padající nůž.",
-        "Atraktivní valuace P/E 12.7 <= 24.0",
+        "Atraktivní valuace P/E 12.2 <= 24.0",
         "Konsenzus Wall Street indikuje silný růstový potenciál +18.5%",
         "⚠️ Klesající tržby (-9.8% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Michael Burry Found a Homebuilder at 0.6 Times Book. It’s Not Lennar",
         "LEN, DHI, PHM Stock In Focus: US Homebuilder Lennar Set For Worst Year Since 2008, While Most Real Estate Stocks Tumble Amid Sales Lull",
         "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
         "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
-        "D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look",
-        "Lennar Stock Falls 7% After Hours on a Big Earnings Miss. Is It Time to Buy the Dip?"
+        "D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look"
       ]
     },
     {
@@ -6853,7 +6853,7 @@
       "roe_pct": 8.6,
       "target_price": 32.91,
       "upside_pct": 9.4,
-      "analyst_consensus": "HOLD",
+      "analyst_consensus": "NONE",
       "fcf": 196614432,
       "rsi": 55.5,
       "sma_50": 28.68,
@@ -6980,11 +6980,11 @@
         "⚠️ Klesající tržby (-3.2% YoY) – narušený růstový profil"
       ],
       "news": [
+        "Michael Burry Found a Homebuilder at 0.6 Times Book. It’s Not Lennar",
+        "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
         "KB Home (KBH) Misses Q4 Earnings Estimates",
         "‘Your Husband Is a Bankruptcy Looking for a Place to Happen’: Dave Ramsey to Wife of Contractor With $600K in Debt",
-        "Lennar Stock Just Had Its Worst Week Since April 2020. Is Berkshire Early or Wrong?",
-        "D.R. Horton (DHI) Draws Fresh Focus As Charter Changes Put Valuation In View",
-        "D.R. Horton (DHI) Stock Looks Stretched On Cash Flow Value"
+        "Lennar Stock Just Had Its Worst Week Since April 2020. Is Berkshire Early or Wrong?"
       ]
     }
   ],
@@ -6995,7 +6995,7 @@
       "sector": "Information Technology",
       "price": 78.47,
       "pe": 34.12,
-      "forward_pe": 21.29,
+      "forward_pe": 21.17,
       "debt_to_equity": 103.5,
       "rev_growth_pct": 65.1,
       "profit_margin_pct": 18.0,
@@ -7099,11 +7099,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +25.3%"
       ],
       "news": [
-        "Did Hewlett Packard Enterprise's 110% Run Pass You By? What The Bulls Got Right",
-        "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-        "Hewlett Packard Enterprise (HPE) Stock May Trade At A Discount Following Its 254% Run",
-        "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
-        "Why Hewlett Packard Enterprise (HPE) Shares Moved After Its Latest Update"
+        "Sandisk (SNDK) Stock's Fall: Bargain Or Warning?",
+        "Super Micro Stock Fell As Its Sales Target Rose",
+        "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges",
+        "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+        "HPE vs. AMD: Which Stock Is the Better Value Option?"
       ]
     },
     {
@@ -7111,7 +7111,7 @@
       "name": "BrightSpring Health Services",
       "sector": "Health Care",
       "price": 69.23,
-      "pe": 49.1,
+      "pe": 48.41,
       "forward_pe": 28.5,
       "debt_to_equity": 108.8,
       "rev_growth_pct": 26.4,
@@ -7151,7 +7151,7 @@
       "sector": "Health Care",
       "price": 435.11,
       "pe": 42.45,
-      "forward_pe": 21.05,
+      "forward_pe": 21.15,
       "debt_to_equity": 70.8,
       "rev_growth_pct": 26.1,
       "profit_margin_pct": 0.8,
@@ -7190,7 +7190,7 @@
       "sector": "Financials",
       "price": 90.33,
       "pe": 161.3,
-      "forward_pe": 5.57,
+      "forward_pe": 5.58,
       "debt_to_equity": 98.9,
       "rev_growth_pct": 63.7,
       "profit_margin_pct": -11.2,
@@ -7228,8 +7228,8 @@
       "name": "Royal Gold",
       "sector": "Materials",
       "price": 260.06,
-      "pe": 25.85,
-      "forward_pe": 20.49,
+      "pe": 25.32,
+      "forward_pe": 20.68,
       "debt_to_equity": 1.9,
       "rev_growth_pct": 84.8,
       "profit_margin_pct": 48.0,
@@ -7255,11 +7255,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +20.8%"
       ],
       "news": [
+        "Agnico Eagle's Dividend Needs Only About $1,900 Gold",
+        "Royal Gold (RGLD) Stock May Be Reasonably Priced As Royalty Deal Expands Exposure",
+        "A 55-Year-Old Put $100,000 Into Royal Gold at the End of 2016. Now 65, His Shares Are Worth About $404,700, and a Dividend Raised Every Year Since 2005 Pays Him $3,315 a Year",
         "A 63-Year-Old Retiree Put $90,000 Into Newmont, Agnico Eagle and Royal Gold for Income. Three Years Later Her Gold Stocks Pay $2,259 a Year and Have More Than Doubled",
-        "Royal Gold Sees Growth Ahead, Says Market Is Overlooking Its Cash Flow",
-        "Can Royal Gold's Recent Acquisition Expand Its Copper-Gold Exposure?",
-        "Why Is Franco-Nevada (FNV) Up 3.8% Since Last Earnings Report?",
-        "The Landlords of the Gold Rush: How Royalty Companies Collect on Gold Without Running a Single Mine"
+        "Royal Gold Sees Growth Ahead, Says Market Is Overlooking Its Cash Flow"
       ]
     },
     {
@@ -7306,8 +7306,8 @@
       "name": "BioMarin Pharmaceutical",
       "sector": "Health Care",
       "price": 63.65,
-      "pe": 10.06,
-      "forward_pe": 10.06,
+      "pe": 10.11,
+      "forward_pe": 10.11,
       "debt_to_equity": 67.0,
       "rev_growth_pct": 32.0,
       "profit_margin_pct": -0.5,
@@ -7344,7 +7344,7 @@
       "name": "TD Synnex",
       "sector": "Information Technology",
       "price": 241.83,
-      "pe": 14.42,
+      "pe": 14.75,
       "forward_pe": 9.74,
       "debt_to_equity": 64.8,
       "rev_growth_pct": 37.7,
@@ -7408,11 +7408,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +33.7%"
       ],
       "news": [
+        "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+        "MarketBeat Week in Review - 12/21 - 12/25",
+        "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
         "X-Energy (XE) Catches the Santa Claus Rally Wave",
-        "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
-        "PJM’s CEO Warns of a “Legitimate Reliability Threat” and Possible Outages in 2027. That’s Pricing Power for Constellation and Vistra",
-        "Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?",
-        "Energy Transition Update - AI Drives Innovation In Automobiles And Robotics"
+        "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?"
       ]
     },
     {
@@ -7420,7 +7420,7 @@
       "name": "Monolithic Power Systems",
       "sector": "Information Technology",
       "price": 1435.27,
-      "pe": 78.69,
+      "pe": 79.17,
       "forward_pe": 30.77,
       "debt_to_equity": 0.6,
       "rev_growth_pct": 63.1,
@@ -7446,11 +7446,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +27.6%"
       ],
       "news": [
+        "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
         "Could You Have Seen Monolithic Power Stock's Run Coming?",
         "Navitas Semiconductor Just Gained 18% in a Month: Take Profits, or Buy More?",
         "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-        "Monolithic Power Systems Tops $1 Billion in Q3 Sales – a Company First – All-Time Highs Within Reach",
-        "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus"
+        "Monolithic Power Systems Tops $1 Billion in Q3 Sales – a Company First – All-Time Highs Within Reach"
       ]
     },
     {
@@ -7458,7 +7458,7 @@
       "name": "Celsius Holdings",
       "sector": "Consumer Staples",
       "price": 34.38,
-      "pe": 37.37,
+      "pe": 38.63,
       "forward_pe": 20.64,
       "debt_to_equity": 22.2,
       "rev_growth_pct": 16.8,
@@ -7497,7 +7497,7 @@
       "sector": "Industrials",
       "price": 84.25,
       "pe": 16.82,
-      "forward_pe": 11.31,
+      "forward_pe": 11.28,
       "debt_to_equity": 88.5,
       "rev_growth_pct": 21.1,
       "profit_margin_pct": 4.6,
@@ -7522,11 +7522,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +20.9%"
       ],
       "news": [
-        "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
-        "Delta makes a timely move as Christmas travel unravels",
-        "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake",
-        "Another airline starts charging travelers a fuel fee",
-        "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027"
+        "Update: Cruise Line, Airline Stocks Fall Pre-Bell After US Strikes on Cuba",
+        "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
+        "Cruise Line, Airline Stocks Fall Pre-Bell After US Strikes on Cuba",
+        "Warren Buffett’s Berkshire Can’t Stop Buying Delta. Why DAL Stock Is Worth a Look Before It Reports in January.",
+        "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027."
       ]
     },
     {
@@ -7560,11 +7560,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 53.8)"
       ],
       "news": [
-        "Texas Instruments (TXN), What Is Behind The Fresh Attention?",
-        "Texas Instruments Sales Jumped 28%. Are Investors Pricing In Peak Earnings?",
-        "Wall Street Analysts See Texas Instruments (TXN) as a Buy: Should You Invest?",
-        "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
-        "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives"
+        "Is Broadcom Stock Still A Buy Right Now?",
+        "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+        "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+        "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right",
+        "Texas Instruments Incorporated (TXN) Is a Trending Stock: Facts to Know Before Betting on It"
       ]
     },
     {
@@ -7610,7 +7610,7 @@
       "name": "Allison Transmission",
       "sector": "Industrials",
       "price": 125.59,
-      "pe": 17.89,
+      "pe": 18.12,
       "forward_pe": 10.83,
       "debt_to_equity": 196.7,
       "rev_growth_pct": 121.4,
@@ -7724,8 +7724,8 @@
       "name": "Nucor",
       "sector": "Materials",
       "price": 275.76,
-      "pe": 17.75,
-      "forward_pe": 11.4,
+      "pe": 17.56,
+      "forward_pe": 10.96,
       "debt_to_equity": 29.4,
       "rev_growth_pct": 32.0,
       "profit_margin_pct": 9.3,
@@ -7762,7 +7762,7 @@
       "name": "Nexstar Media Group",
       "sector": "Communication Services",
       "price": 214.86,
-      "pe": 19.44,
+      "pe": 19.0,
       "forward_pe": 11.0,
       "debt_to_equity": 474.4,
       "rev_growth_pct": 78.0,
@@ -7801,7 +7801,7 @@
       "sector": "Energy",
       "price": 316.52,
       "pe": 28.01,
-      "forward_pe": 26.53,
+      "forward_pe": 25.64,
       "debt_to_equity": 501.0,
       "rev_growth_pct": 34.9,
       "profit_margin_pct": 13.5,
@@ -7838,7 +7838,7 @@
       "name": "Oneok",
       "sector": "Energy",
       "price": 94.9,
-      "pe": 14.49,
+      "pe": 14.74,
       "forward_pe": 15.5,
       "debt_to_equity": 87.7,
       "rev_growth_pct": 44.3,
@@ -7864,11 +7864,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 63.0)"
       ],
       "news": [
+        "ONEOK or Home Depot: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+        "ONEOK or Dorian LPG: The One Dividend Stock I’d Hold for the Next 20 Years",
         "ABM Industries or ONEOK: Only One Gets My Dividend Dollars for the Next 20 Years",
         "A 67-Year-Old With $750,000 in ONEOK, UDR and Lincoln National Collects $2,898 a Month in Dividends. How Safe Is Each Check?",
-        "How to Build $900 a Month in Dividend Income With 3 Energy Stocks That Pay Through Oil Swings",
-        "How Many Shares of ONEOK or Williams Pay $1,000 a Month in Dividends?",
-        "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?"
+        "How to Build $900 a Month in Dividend Income With 3 Energy Stocks That Pay Through Oil Swings"
       ]
     },
     {
@@ -7914,8 +7914,8 @@
       "name": "Crane",
       "sector": "Industrials",
       "price": 232.79,
-      "pe": 39.26,
-      "forward_pe": 28.4,
+      "pe": 40.0,
+      "forward_pe": 28.38,
       "debt_to_equity": 41.7,
       "rev_growth_pct": 28.1,
       "profit_margin_pct": 12.4,
@@ -7952,8 +7952,8 @@
       "name": "Carvana",
       "sector": "Consumer Discretionary",
       "price": 80.65,
-      "pe": 38.77,
-      "forward_pe": 37.51,
+      "pe": 37.86,
+      "forward_pe": 37.65,
       "debt_to_equity": 100.8,
       "rev_growth_pct": 42.4,
       "profit_margin_pct": 6.2,
@@ -7990,7 +7990,7 @@
       "name": "Expeditors International",
       "sector": "Industrials",
       "price": 202.91,
-      "pe": 25.78,
+      "pe": 25.62,
       "forward_pe": 21.04,
       "debt_to_equity": 24.6,
       "rev_growth_pct": 41.9,
@@ -7998,7 +7998,7 @@
       "roe_pct": 45.1,
       "target_price": 206.5,
       "upside_pct": 1.8,
-      "analyst_consensus": "HOLD",
+      "analyst_consensus": "NONE",
       "fcf": 788741760,
       "rsi": 56.7,
       "sma_50": 197.95,
@@ -8016,11 +8016,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 56.7)"
       ],
       "news": [
+        "UPS Stock And 2 Logistics Leaders Backed by Easier US China Trade",
         "AAL Celebrates New AAdvantage Silverbird Status With Surprise Flight",
         "Canadian Pacific Holiday Train Raises Nearly $2M Across Canada and U.S.",
         "Will the Santa Claus Rally Happen in 2026? 4 Momentum Stocks to Watch",
-        "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel",
-        "Ryanair Expands Vitoria Summer 2027 Schedule With 20% More Seats"
+        "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel"
       ]
     },
     {
@@ -8028,8 +8028,8 @@
       "name": "Moderna",
       "sector": "Health Care",
       "price": 250.86,
-      "pe": -61.91,
-      "forward_pe": -61.91,
+      "pe": -59.89,
+      "forward_pe": -59.89,
       "debt_to_equity": 61.9,
       "rev_growth_pct": 29.2,
       "profit_margin_pct": -110.5,
@@ -8054,11 +8054,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 57.5)"
       ],
       "news": [
-        "Moderna Just Reported Its Third Win in 8 Days, and Its 751% Year Still Sent Investors a Warning. Here’s What It Means for a 67-Year-Old Who Put $10,000 In at the 2021 Peak",
-        "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-        "Moderna CEO Stéphane Bancel Just Announced Great News for Investors",
-        "Moderna’s Experimental mRNA Treatment Slashes Hospitalizations In Rare Metabolic Disorder",
-        "Jefferies Raises Its Merck Target to $181. Is It Still Too Low?"
+        "Why Pfizer Stock Looks Like A Business On Sale",
+        "Moderna vs. BioNTech: Moderna's Cancer Breakthrough Changes the Equation, but Which Stock Is the Better Buy for 2027?",
+        "S&P 500’s 751% shock winner backs Warren Buffett’s will rule",
+        "Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
+        "Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy?"
       ]
     },
     {
@@ -8092,11 +8092,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 58.8)"
       ],
       "news": [
-        "1 Analyst Says Cybersecurity Is an \"AI Winner in Nearly Every Scenario.\"  Here Are 2 Top Picks for 2027.",
-        "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)?",
-        "How Rare Is BlackBerry's Record Operating Margin?",
-        "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
-        "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives"
+        "457 Reasons to Buy CrowdStrike Stock in 2027",
+        "3 Space Supplier Stocks to Watch in 2027 as AI Data Centers Start Moving Into Orbit",
+        "Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap?",
+        "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+        "Zscaler Is Up 31% in 2026. CrowdStrike’s 129% Gain Now Decides the Rest"
       ]
     },
     {
@@ -8129,11 +8129,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +26.0%"
       ],
       "news": [
-        "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-        "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
-        "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
-        "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-        "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet"
+        "Is Broadcom Stock Still A Buy Right Now?",
+        "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+        "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
+        "Marvell Is Up 89% in 2026 and Has 38 Buy Ratings With No Sells. Is There Still Room to Run?",
+        "Mizuho’s Klein shares his top tech stock picks and avoids for 2027"
       ]
     },
     {
@@ -8166,11 +8166,11 @@
         "Institucionální Golden Stack (SMA 50 $648.9 > SMA 200 $629.67)"
       ],
       "news": [
-        "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-        "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "Bull of the Day: Marvell Technology (MRVL)",
-        "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-        "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains"
+        "In 2027, we'll become bot bosses",
+        "META near-term technical setup: bullish trend, crowded oscillators",
+        "Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened",
+        "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+        "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)"
       ]
     },
     {
@@ -8203,11 +8203,11 @@
         "Institucionální Golden Stack (SMA 50 $187.4 > SMA 200 $182.95)"
       ],
       "news": [
+        "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026?",
         "Is ATI (ATI) Priced Beyond What Its Cash Flow Can Support?",
         "ATI (ATI) Outperforms Broader Market: What You Need to Know",
         "ATI Stock: Was It The Industry Or The Company?",
-        "ATI (ATI) Is a Great Choice for 'Trend' Investors, Here's Why",
-        "ATI vs. HWM: Which Aerospace & Defense Stock Holds the Edge?"
+        "ATI (ATI) Is a Great Choice for 'Trend' Investors, Here's Why"
       ]
     },
     {
@@ -8215,8 +8215,8 @@
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "price": 208.16,
-      "pe": 136.95,
-      "forward_pe": 81.12,
+      "pe": 139.7,
+      "forward_pe": 81.79,
       "debt_to_equity": 2.0,
       "rev_growth_pct": 95.9,
       "profit_margin_pct": 50.3,
@@ -8240,11 +8240,11 @@
         "Institucionální Golden Stack (SMA 50 $180.58 > SMA 200 $158.92)"
       ],
       "news": [
-        "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-        "Palantir Stock Hinges On Contracts, Not Sales Growth",
-        "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
-        "Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable'",
-        "Two Stocks Make Nasdaq's 142% Rally Look Small"
+        "AppLovin And Shopify Lead Our Ranking Of Founders",
+        "HubSpot's Price Expects A Cash Drop That Hasn't Come",
+        "Michael Burry Is Getting Close to Shorting Anthropic. Why ANT Stock’s Rocky Nasdaq-100 Debut Matters More for Your Money.",
+        "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+        "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027"
       ]
     },
     {
@@ -8252,7 +8252,7 @@
       "name": "Everpure",
       "sector": "Information Technology",
       "price": 140.69,
-      "pe": 154.6,
+      "pe": 163.59,
       "forward_pe": 32.79,
       "debt_to_equity": 14.9,
       "rev_growth_pct": 51.4,
@@ -8289,7 +8289,7 @@
       "name": "Arista Networks",
       "sector": "Information Technology",
       "price": 234.54,
-      "pe": 61.08,
+      "pe": 62.88,
       "forward_pe": 38.67,
       "debt_to_equity": null,
       "rev_growth_pct": 58.5,
@@ -8314,11 +8314,11 @@
         "Institucionální Golden Stack (SMA 50 $189.35 > SMA 200 $175.82)"
       ],
       "news": [
-        "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-        "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
-        "Brokers Suggest Investing in Arista Networks (ANET): Read This Before Placing a Bet",
-        "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
-        "2 Sectors Poised for a Boom in 2027 With 4 Top-Ranked Stocks to Buy"
+        "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?",
+        "AMD's Lisa Su Tops Our Ranking Of Women CEOs",
+        "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure",
+        "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027",
+        "Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?"
       ]
     },
     {
@@ -8388,11 +8388,11 @@
         "Institucionální Golden Stack (SMA 50 $102.43 > SMA 200 $97.73)"
       ],
       "news": [
+        "Clorox Pays $3,680 More in Annual Dividends Than Church & Dwight on a $100,000 Investment",
         "How Many Shares of Procter & Gamble or Clorox Pay $1,000 a Month in Dividends?",
         "Clorox's Growth Prospects for 2027: Should You Buy or Hold?",
         "Are Options Traders Betting on a Big Move in The Clorox Company Stock?",
-        "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-        "How Is Clorox’s Stock Performance Compared to Other Consumer Staples Stocks"
+        "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027"
       ]
     },
     {
@@ -8438,7 +8438,7 @@
       "sector": "Health Care",
       "price": 1049.51,
       "pe": 23.2,
-      "forward_pe": 14.44,
+      "forward_pe": 14.4,
       "debt_to_equity": 8.1,
       "rev_growth_pct": 36.3,
       "profit_margin_pct": 28.5,
@@ -8462,11 +8462,11 @@
         "Institucionální Golden Stack (SMA 50 $944.69 > SMA 200 $778.62)"
       ],
       "news": [
+        "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
         "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
         "Why Regeneron (REGN)’s Drug Pipeline Could Deliver Massive Returns Over the Next 5 Years",
         "What Eli Lilly's Worst Falls Did to $500,000",
-        "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
-        "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+        "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?"
       ]
     },
     {
@@ -8536,11 +8536,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +40.2%"
       ],
       "news": [
-        "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
-        "Musk: Starship Will Carry “~100Tb/Flight in 2028.” Its Latest Starlink V3 Flight Added Up to 24 Terabits",
-        "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
-        "United Airlines (UAL) Just Posted Record Revenue. Can It Outrun Its Fuel Bill?",
-        "United Airlines (UAL) Suffers a Larger Drop Than the General Market: Key Insights"
+        "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
+        "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
+        "Billionaire Stanley Druckenmiller’s Fund Dumped Nearly 1.4 Million Shares and Walked Away From 2 Major U.S. Airlines",
+        "Some Loyalty Programs Will Hand a Late Parent’s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
+        "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue"
       ]
     },
     {
@@ -8585,7 +8585,7 @@
       "name": "Generac",
       "sector": "Industrials",
       "price": 239.55,
-      "pe": 47.25,
+      "pe": 46.25,
       "forward_pe": 16.97,
       "debt_to_equity": 47.2,
       "rev_growth_pct": 16.2,
@@ -8593,7 +8593,7 @@
       "roe_pct": 10.6,
       "target_price": 289.5,
       "upside_pct": 20.9,
-      "analyst_consensus": "NONE",
+      "analyst_consensus": "BUY",
       "fcf": 335098368,
       "rsi": 62.4,
       "sma_50": 204.93,
@@ -8610,11 +8610,11 @@
         "Konsenzus Wall Street indikuje růstový potenciál +20.9%"
       ],
       "news": [
+        "Company News for Dec 28, 2026",
+        "Generac (GNRC) Stock May Be 11% Undervalued Following AI Backup Power Demand",
+        "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
         "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
-        "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
-        "US Equity Indexes End Higher After US Trade Truce With China",
-        "Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Proposal — GNRC Stock Tracks Best Day In A Month",
-        "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension"
+        "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today"
       ]
     },
     {
@@ -8623,7 +8623,7 @@
       "sector": "Utilities",
       "price": 280.65,
       "pe": 22.56,
-      "forward_pe": 20.97,
+      "forward_pe": 20.98,
       "debt_to_equity": 70.8,
       "rev_growth_pct": 45.4,
       "profit_margin_pct": 12.8,
@@ -8647,11 +8647,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 62.2)"
       ],
       "news": [
+        "The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.",
+        "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
         "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
         "Should I Buy Constellation Energy Stock After Its Fall?",
-        "Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?",
-        "America’s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.",
-        "Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?"
+        "Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?"
       ]
     },
     {
@@ -8771,13 +8771,13 @@
       "sector": "Information Technology",
       "price": 52.82,
       "pe": 97.81,
-      "forward_pe": 24.63,
+      "forward_pe": 24.57,
       "debt_to_equity": 68.8,
       "rev_growth_pct": 17.4,
       "profit_margin_pct": 7.4,
       "roe_pct": 6.4,
-      "target_price": 61.37,
-      "upside_pct": 16.2,
+      "target_price": 61.54,
+      "upside_pct": 16.5,
       "analyst_consensus": "BUY",
       "fcf": 509857376,
       "rsi": 62.0,
@@ -8795,11 +8795,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 62.0)"
       ],
       "news": [
+        "Dynatrace (DT) Faces A Fresh Test Following Its Consumption Growth Narrative",
+        "Dynatrace (DT) Stock May Be A Bargain On Recurring Cash Flow",
         "What Is George Soros Buying? 5 New Stocks From His Latest Filing",
         "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-        "Datadog Just Gained 25% in a Month: Take Profits, or Buy More?",
-        "Dynatrace: 3 Key Takeaways for Long-Term Investors",
-        "Should This Number Worry Datadog Stock Holders?"
+        "Datadog Just Gained 25% in a Month: Take Profits, or Buy More?"
       ]
     },
     {
@@ -8881,7 +8881,7 @@
       "name": "Toast, Inc.",
       "sector": "Financials",
       "price": 34.37,
-      "pe": 36.96,
+      "pe": 38.19,
       "forward_pe": 19.56,
       "debt_to_equity": null,
       "rev_growth_pct": 21.3,
@@ -8943,11 +8943,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 53.8)"
       ],
       "news": [
+        "AppLovin And Shopify Lead Our Ranking Of Founders",
         "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
         "Opinion: Booking’s Selloff Is “Mostly Over AI Fears Which Are Unfounded.” Time to Buy?",
         "Breakfast News: 4 Stocks That Surprised Us in 2026",
-        "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
-        "Citi bets on AI-driven growth in naming top internet stock picks for 2027"
+        "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?"
       ]
     },
     {
@@ -8992,8 +8992,8 @@
       "name": "NXP Semiconductors",
       "sector": "Information Technology",
       "price": 267.52,
-      "pe": 21.05,
-      "forward_pe": 14.57,
+      "pe": 20.95,
+      "forward_pe": 14.58,
       "debt_to_equity": 88.1,
       "rev_growth_pct": 19.3,
       "profit_margin_pct": 23.4,
@@ -9030,7 +9030,7 @@
       "sector": "Health Care",
       "price": 438.28,
       "pe": 53.0,
-      "forward_pe": 35.15,
+      "forward_pe": 35.13,
       "debt_to_equity": null,
       "rev_growth_pct": 21.7,
       "profit_margin_pct": 25.5,
@@ -9054,11 +9054,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 58.9)"
       ],
       "news": [
-        "Can SYK Stock Bounce 50% After Its Latest Drop?",
-        "Are You Sure You Understand JNJ Stock's Risk?",
-        "Compass Pathways' COMP360 NDA Wins FDA Acceptance for Priority Review",
-        "Here is What to Know Beyond Why Intuitive Surgical, Inc. (ISRG) is a Trending Stock",
-        "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?"
+        "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
+        "2 Beaten-Down Healthcare Stocks to Buy for 2027 and Beyond",
+        "A $9.4 Billion Fund Bought These 3 Stocks Last Quarter",
+        "Intuitive Surgical (ISRG), Why Is It Drawing Fresh Attention Now?",
+        "Can SYK Stock Bounce 50% After Its Latest Drop?"
       ]
     },
     {
@@ -9067,7 +9067,7 @@
       "sector": "Materials",
       "price": 566.03,
       "pe": 42.24,
-      "forward_pe": 32.06,
+      "forward_pe": 31.8,
       "debt_to_equity": 75.0,
       "rev_growth_pct": 28.3,
       "profit_margin_pct": 31.9,
@@ -9091,11 +9091,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 61.3)"
       ],
       "news": [
+        "Jim Cramer’s Martin Marietta Pick Has a Multibillion-Dollar Expansion Story",
         "With CRH 34% Below Its High, Its International Division President Just Bought $5.3 Million of Stock. Time to Follow?",
         "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
         "CRH Blames The Housing Market. Does It Hold Up?",
-        "3 Industrial Stocks Riding U.S. Onshoring Demand Including Eaton Stock",
-        "Martin Marietta Materials (MLM) Stock Looks Reasonable After Its 33% Five Year Run"
+        "3 Industrial Stocks Riding U.S. Onshoring Demand Including Eaton Stock"
       ]
     },
     {
@@ -9103,7 +9103,7 @@
       "name": "Watts Water Technologies",
       "sector": "Industrials",
       "price": 357.37,
-      "pe": 26.93,
+      "pe": 26.79,
       "forward_pe": 24.78,
       "debt_to_equity": 8.4,
       "rev_growth_pct": 19.0,
@@ -9140,8 +9140,8 @@
       "name": "Corpay",
       "sector": "Financials",
       "price": 470.85,
-      "pe": 25.58,
-      "forward_pe": 14.76,
+      "pe": 25.89,
+      "forward_pe": 14.79,
       "debt_to_equity": 310.6,
       "rev_growth_pct": 17.9,
       "profit_margin_pct": 23.7,
@@ -9202,11 +9202,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 59.4)"
       ],
       "news": [
+        "Wall Street Analysts Think ExlService Holdings (EXLS) Could Surge 30.47%: Read This Before Placing a Bet",
         "ExlService (EXLS) Stock Could Trade Above Fair Value On AI Recognition",
         "Is ExlService Holdings (EXLS) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
         "Can Innodata's $29M Pretraining Deal Strengthen Its 2027 Prospects?",
-        "Telos Corporation (TLS) Soars to 52-Week High, Time to Cash Out?",
-        "The Zacks Analyst Blog Highlights Accenture, ExlService, Grid Dynamics and Hackett"
+        "Telos Corporation (TLS) Soars to 52-Week High, Time to Cash Out?"
       ]
     },
     {
@@ -9214,7 +9214,7 @@
       "name": "CareTrust REIT",
       "sector": "Real Estate",
       "price": 39.86,
-      "pe": 25.07,
+      "pe": 24.76,
       "forward_pe": 20.71,
       "debt_to_equity": 38.6,
       "rev_growth_pct": 33.2,
@@ -9252,7 +9252,7 @@
       "sector": "Real Estate",
       "price": 20.99,
       "pe": 38.87,
-      "forward_pe": 174.92,
+      "forward_pe": 149.93,
       "debt_to_equity": 89.5,
       "rev_growth_pct": 16.3,
       "profit_margin_pct": 12.3,
@@ -9276,11 +9276,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 63.9)"
       ],
       "news": [
+        "5 Best Monthly Dividend Stocks to Buy for $3,000 a Month in 2027",
+        "5 Monthly Dividend Stocks for Passive Income",
+        "A $300,000 Portfolio in Clearway Energy, Healthpeak and National Health Investors Pays $17,317 a Year in Dividends. Here’s What Happens if One Cuts",
         "A $1,200,000 Portfolio in National Health Investors, Enterprise Products and Healthpeak Pays $69,657 a Year in Dividends. Here’s What Happens if One Cuts",
-        "A 70-Year-Old With $500,000 in Healthpeak, Americold Realty Trust and Enterprise Products Collects $2,519 a Month in Dividends. How Safe Is Each Check?",
-        "Is Healthpeak Properties Stock Outperforming the Nasdaq?",
-        "A $300,000 Portfolio in International Paper, Clearway Energy and Healthpeak Pays $18,308 a Year in Dividends. Here’s What Happens if One Cuts",
-        "A $1,200,000 Portfolio in Healthpeak, Pfizer and Clearway Energy Pays $73,463 a Year in Dividends. Here’s What Happens if One Cuts"
+        "A 70-Year-Old With $500,000 in Healthpeak, Americold Realty Trust and Enterprise Products Collects $2,519 a Month in Dividends. How Safe Is Each Check?"
       ]
     },
     {
@@ -9350,11 +9350,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 54.5)"
       ],
       "news": [
+        "5 Stocks Hedge Funds Sold Too Soon in 2026",
+        "She Wears an LED Face Mask to Look 10 Years Younger at 66. It Burns Her Skin and Blurs Her Sight, and Medicare Calls the $30,000 Repair Cosmetic",
+        "BMRRY or SN: Which Is the Better Value Stock Right Now?",
         "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
-        "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions",
-        "FDA Face Mask Safety Review Might Change The Case For Investing In SharkNinja (SN)",
-        "SharkNinja (SN) Stock Looks Fully Priced As FDA Mask Probe Unfolds",
-        "Why Did SharkNinja Stock Fall?"
+        "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions"
       ]
     },
     {
@@ -9363,7 +9363,7 @@
       "sector": "Financials",
       "price": 286.67,
       "pe": 43.77,
-      "forward_pe": 19.38,
+      "forward_pe": 19.44,
       "debt_to_equity": 56.0,
       "rev_growth_pct": 20.9,
       "profit_margin_pct": 10.8,
@@ -9399,8 +9399,8 @@
       "name": "Dominion Energy",
       "sector": "Utilities",
       "price": 66.98,
-      "pe": 21.89,
-      "forward_pe": 17.53,
+      "pe": 22.11,
+      "forward_pe": 17.54,
       "debt_to_equity": 161.6,
       "rev_growth_pct": 24.1,
       "profit_margin_pct": 14.0,
@@ -9424,11 +9424,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 54.4)"
       ],
       "news": [
-        "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
-        "Five Years of Dividends and a Double-Digit Gain in 2026 Have Left $1,000 in Dominion Energy Worth Less Than $1,150",
-        "Is Half-Price PCG Stock A Real Bargain?",
-        "Only 3 Shopping Days Until Christmas: These High-Yield Dividend Stocks Are on the Clearance Rack",
-        "How to Build $900 a Month in Tax-Free Dividend Income Inside a Roth IRA With 3 Utility Stocks"
+        "Kraft Heinz or Dominion: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+        "How Many Shares of Xcel Energy, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
+        "A 65-Year-Old With $1,250,000 in Dominion, American Homes 4 Rent and Ingredion Collects $4,041 a Month in Dividends. How Safe Is Each Check?",
+        "An $850,000 Portfolio in U.S. Bancorp, Dominion and American Homes 4 Rent Pays $33,637 a Year in Dividends. Here’s What Happens if One Cuts",
+        "Dominion or Bank of America: Only One Gets My Dividend Dollars for the Next 20 Years"
       ]
     },
     {
@@ -9498,11 +9498,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 58.9)"
       ],
       "news": [
+        "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
         "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
         "10 Merger Arbitrage Stocks Trading at Massive Spreads",
         "Analog-Mixed Signal Stocks MTSI, MXL and SLAB Are Strong Buys",
-        "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-        "Silicon Labs (SLAB) Stock Looks Discounted On Its 83% Run"
+        "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing"
       ]
     },
     {
@@ -9510,7 +9510,7 @@
       "name": "CDW Corporation",
       "sector": "Information Technology",
       "price": 188.06,
-      "pe": 21.25,
+      "pe": 22.02,
       "forward_pe": 15.11,
       "debt_to_equity": 298.4,
       "rev_growth_pct": 17.7,
@@ -9535,11 +9535,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 62.5)"
       ],
       "news": [
+        "Why Morgan Stanley Singled Out CDW (CDW) for 2027",
         "Is Buying CDW Stock At A High A Mistake?",
         "Will AI Leadership Shake Up Change CDW (CDW) Stock Narrative",
         "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?",
-        "Is CDW Corporation Stock Outperforming the Nasdaq?",
-        "Schools and Businesses Buy Tech Through CDW—Has It Run Too Far?"
+        "Is CDW Corporation Stock Outperforming the Nasdaq?"
       ]
     },
     {
@@ -9547,8 +9547,8 @@
       "name": "Howmet Aerospace",
       "sector": "Industrials",
       "price": 249.84,
-      "pe": 48.7,
-      "forward_pe": 37.59,
+      "pe": 48.99,
+      "forward_pe": 37.5,
       "debt_to_equity": 80.2,
       "rev_growth_pct": 29.4,
       "profit_margin_pct": 21.1,
@@ -9583,8 +9583,8 @@
       "name": "Fox Corporation (Class A)",
       "sector": "Communication Services",
       "price": 74.13,
-      "pe": 15.71,
-      "forward_pe": 14.51,
+      "pe": 15.77,
+      "forward_pe": 13.92,
       "debt_to_equity": 59.9,
       "rev_growth_pct": 22.3,
       "profit_margin_pct": 11.3,
@@ -9643,11 +9643,11 @@
         "Institucionální Golden Stack (SMA 50 $12.31 > SMA 200 $11.32)"
       ],
       "news": [
+        "FSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs’ Top Picks For 2027",
+        "Why Cleveland-Cliffs (CLF) Is Getting Attention Now",
+        "Why Cleveland-Cliffs Stock Surged This Week",
         "Cleveland-Cliffs (CLF) Outperforms Broader Market: What You Need to Know",
-        "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
-        "‘Higher for Longer’: Goldman Sachs Says Buy These 2 Steel Stocks for the Year Ahead",
-        "USW, Cleveland-Cliffs ratify contract with $4B facility investment plans",
-        "Why Is Nucor Stock Going Up?"
+        "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks"
       ]
     },
     {
@@ -9727,7 +9727,7 @@
       "name": "TKO Group Holdings",
       "sector": "Communication Services",
       "price": 227.05,
-      "pe": 60.39,
+      "pe": 60.71,
       "forward_pe": 51.86,
       "debt_to_equity": 59.7,
       "rev_growth_pct": 21.5,
@@ -9751,11 +9751,11 @@
         "Institucionální Golden Stack (SMA 50 $195.73 > SMA 200 $192.17)"
       ],
       "news": [
+        "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30",
         "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
         "Why Are Investors Paying A Premium For TKO Stock?",
         "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets",
-        "Is Formula One Group (FWON.K) Undervalued After TKO Takeover Talks Surfaced?",
-        "TKO Group’s Broadening Properties, Big Sales Drive Share Gains"
+        "Is Formula One Group (FWON.K) Undervalued After TKO Takeover Talks Surfaced?"
       ]
     },
     {
@@ -9787,11 +9787,11 @@
         "Institucionální Golden Stack (SMA 50 $121.81 > SMA 200 $106.95)"
       ],
       "news": [
-        "Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll",
-        "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets",
-        "What Can Make Netflix Stock A Buy?",
-        "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
-        "Disney Is Up 20% in a Year. Needham Sees Another 19%"
+        "Kevin O’Leary Says California ‘Needs Better Management’ After ‘Shark Tank’ Left for Atlanta Because Jobs Go Where Conditions Are Right",
+        "Disney’s Marvel gamble is paying off in an unexpected way",
+        "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
+        "Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path",
+        "Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll"
       ]
     },
     {
@@ -9835,8 +9835,8 @@
       "name": "Fox Corporation (Class B)",
       "sector": "Communication Services",
       "price": 66.17,
-      "pe": 14.02,
-      "forward_pe": 12.9,
+      "pe": 14.08,
+      "forward_pe": 13.89,
       "debt_to_equity": 59.9,
       "rev_growth_pct": 22.3,
       "profit_margin_pct": 11.3,
@@ -9908,7 +9908,7 @@
       "sector": "Industrials",
       "price": 1298.29,
       "pe": 36.56,
-      "forward_pe": 23.18,
+      "forward_pe": 23.06,
       "debt_to_equity": null,
       "rev_growth_pct": 22.6,
       "profit_margin_pct": 20.0,
@@ -10003,11 +10003,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 63.9)"
       ],
       "news": [
+        "Raymond James Cut Agree Realty’s (ADC) Target. Why Stay Bullish?",
+        "5 Monthly Dividend Stocks for Passive Income",
+        "How a Roth IRA Could Save Retirees Nearly $5,000 a Year in Taxes on These 2 REIT Dividend Stocks",
         "Can Realty Income's Net Lease Portfolio Support Durable Growth?",
-        "Can Realty Income's UPREIT Structure Unlock Growth Opportunities?",
-        "Are Options Traders Betting on a Big Move in Agree Realty Stock?",
-        "4 Monthly Dividend Stocks That Pay Retirees Like a Paycheck",
-        "How Many Shares of Agree Realty or Kimco Realty Pay $1,000 a Month in Dividends?"
+        "Can Realty Income's UPREIT Structure Unlock Growth Opportunities?"
       ]
     },
     {
@@ -10040,11 +10040,11 @@
         "Institucionální Golden Stack (SMA 50 $365.22 > SMA 200 $352.01)"
       ],
       "news": [
+        "5 Stocks Hedge Funds Sold Too Soon in 2026",
         "America’s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.",
         "Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year",
         "Is Talen Stock Paying You Enough For The Swings?",
-        "CEG vs. TLN: Which Power Stock Has the Edge as Power Demand Rises?",
-        "Talen Energy (TLN) Stock Looks Overvalued Based On Its Sales"
+        "CEG vs. TLN: Which Power Stock Has the Edge as Power Demand Rises?"
       ]
     },
     {
@@ -10076,11 +10076,11 @@
         "Ideální startovní momentum bez přehřátí (RSI 63.6)"
       ],
       "news": [
-        "Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win",
-        "Has GE Aerospace Stock Changed What You Own?",
-        "GE vs. TXT: Which Aerospace & Defense Player Holds More Potential?",
-        "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
-        "A $10 Billion Hedge Fund Has 49% of Its Stock Portfolio in GE Aerospace. It’s Up 14% Since Sept. 30"
+        "GE Aerospace's Best Growth Is In Engines Already Flying",
+        "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed",
+        "Will Ohio Engine Expansion Change GE Stock's Narrative",
+        "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
+        "A $10 Billion Hedge Fund Has 84% of Its Stock Portfolio in Just 3 Stocks. Solventum Is 28% of It"
       ]
     },
     {
@@ -10113,11 +10113,11 @@
         "Institucionální Golden Stack (SMA 50 $245.53 > SMA 200 $228.03)"
       ],
       "news": [
+        "5 Stocks That Historically Rally After Christmas",
         "Missed Welltower (WELL)'s Run? Here's What Early Buyers Saw",
         "Citi Reveals Its Top REIT Stocks for 2027",
         "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
-        "Mizuho names top healthcare REIT picks for 2027",
-        "3 Healthcare Stocks Hitting 52-Week Highs: Can the Rally Continue?"
+        "Mizuho names top healthcare REIT picks for 2027"
       ]
     },
     {
@@ -10150,11 +10150,11 @@
         "Institucionální Golden Stack (SMA 50 $124.38 > SMA 200 $123.53)"
       ],
       "news": [
+        "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
+        "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build",
         "An Elite Semiconductor Stock Worth Considering",
         "Zacks Investment Ideas feature highlights: Lattice",
-        "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?",
-        "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
-        "Has The Story Under Lattice Stock Run Out?"
+        "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?"
       ]
     },
     {
@@ -10187,11 +10187,11 @@
         "Institucionální Golden Stack (SMA 50 $389.76 > SMA 200 $313.73)"
       ],
       "news": [
-        "1 Analyst Says Cybersecurity Is an \"AI Winner in Nearly Every Scenario.\"  Here Are 2 Top Picks for 2027.",
-        "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-        "Yorkville Ives Spots a $1 Trillion Opening for Palo Alto Networks",
-        "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
-        "Palo Alto Networks Takes AI Cybersecurity in New Direction"
+        "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?",
+        "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
+        "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027",
+        "Palo Alto Networks Stock and 2 Security Names in the Post Quantum Spending Shift",
+        "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks"
       ]
     },
     {
@@ -10234,8 +10234,8 @@
       "name": "Vivmark Residential",
       "sector": "Real Estate",
       "price": 68.72,
-      "pe": -359.28,
-      "forward_pe": -359.28,
+      "pe": 170.78,
+      "forward_pe": 170.78,
       "debt_to_equity": 47.6,
       "rev_growth_pct": 55.1,
       "profit_margin_pct": -2.5,
@@ -10294,11 +10294,11 @@
         "Hyper-růst tržeb (+55.5% YoY)"
       ],
       "news": [
-        "5 Stocks Jim Cramer Has Warned Are Too Expensive",
-        "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter",
-        "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
-        "Two Stocks Make Nasdaq's 142% Rally Look Small",
-        "Here’s What Pulled Back AppLovin (APP) in Q3"
+        "AppLovin And Shopify Lead Our Ranking Of Founders",
+        "‘Everywhere we look, the Creator Economy is winning.’ Platforms that embrace user-generated content are beating ‘closed’ rivals, analyst says",
+        "AppLovin vs. Pinterest: What Revenue Trends Over the Past Eight Quarters Tell Investors",
+        "AppLovin’s 80%-Plus Margins on 55% Growth Mean “$7 Billion of Aggregate Profit Annually and Growing.” Time to Buy?",
+        "5 Stocks Jim Cramer Has Warned Are Too Expensive"
       ]
     },
     {
@@ -10307,7 +10307,7 @@
       "sector": "Information Technology",
       "price": 202.14,
       "pe": 66.06,
-      "forward_pe": 51.79,
+      "forward_pe": 51.81,
       "debt_to_equity": 24.9,
       "rev_growth_pct": 20.5,
       "profit_margin_pct": 29.0,
@@ -10330,20 +10330,20 @@
         "Institucionální Golden Stack (SMA 50 $155.97 > SMA 200 $141.8)"
       ],
       "news": [
-        "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
-        "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
-        "What Next For Synopsys Stock After The Drop?",
-        "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-        "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?"
+        "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?",
+        "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+        "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
+        "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
+        "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?"
       ]
     }
   ],
   "ai_analyses": {
     "AMG": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **12.7%**, čistá zisková marže **35.0%** a ROE **23.6%**.\n* **Konsenzus Wall Street:** Doporučení je **STRONG_BUY** s očekávaným zhodnocením **+28.0% (cílová cena Wall Street: $491.86)**.\n* **Technická kondice:** Cena ($384.26) vůči SMA 50 ($384.86) a SMA 200 ($346.56). Wilderovo RSI činí **49.8**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **13.58** (Forward P/E: **8.37**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **84.6%**, volné cash flow: **291,350,016 USD**.\n* **Odchylka od maxima:** Akcie je **-7.7%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Affiliated Managers (AMG) Upgraded to Strong Buy: Here's Why*\n  - *New Strong Buy Stocks for December 24th*\n  - *AMG vs. BLK: Which Stock Should Value Investors Buy Now?*\n",
-    "JKHY": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **8.8%**, čistá zisková marže **20.0%** a ROE **24.3%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+25.2% (cílová cena Wall Street: $198.84)**.\n* **Technická kondice:** Cena ($158.8) vůči SMA 50 ($165.53) a SMA 200 ($153.9). Wilderovo RSI činí **47.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **21.4** (Forward P/E: **19.88**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **5.7%**, volné cash flow: **403,928,256 USD**.\n* **Odchylka od maxima:** Akcie je **-17.9%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Jack Henry & Associates Stock: Is JKHY Underperforming the Technology Sector?*\n  - *Jack Henry Vs Corpay: Which Stock Is The Better Buy?*\n  - *Jack Henry & Associates (JKHY) Faces A Barclays Downgrade, Is The Stock A Bargain?*\n",
-    "SEIC": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **14.4%**, čistá zisková marže **28.1%** a ROE **27.3%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+20.8% (cílová cena Wall Street: $121.62)**.\n* **Technická kondice:** Cena ($100.71) vůči SMA 50 ($104.43) a SMA 200 ($96.98). Wilderovo RSI činí **45.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **17.42** (Forward P/E: **14.26**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **2.4%**, volné cash flow: **408,630,368 USD**.\n* **Odchylka od maxima:** Akcie je **-10.2%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *ETF Platform Win Might Change The Case For Investing In SEI Investments (SEIC)*\n  - *The Average Savings Account Pays Just 0.39%. These 6 Dividend Stocks Pay More*\n  - *Can SEI Investments' Dividend Hike Boost Its Income Appeal?*\n",
-    "TEL": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **11.9%**, čistá zisková marže **16.4%** a ROE **24.6%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+15.2% (cílová cena Wall Street: $253.95)**.\n* **Technická kondice:** Cena ($220.36) vůči SMA 50 ($213.26) a SMA 200 ($210.52). Wilderovo RSI činí **58.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **20.0** (Forward P/E: **14.55**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **45.8%**, volné cash flow: **2,242,374,912 USD**.\n* **Odchylka od maxima:** Akcie je **-12.7%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Is Heat Shrink Tube Growth Altering The Investment Case For TE Connectivity (TEL)?*\n  - *Amphenol's Industrial Sales: Can Growth Hold After a 60% Surge?*\n  - *Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals*\n",
-    "MSFT": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **18.8%**, čistá zisková marže **41.2%** a ROE **34.2%**.\n* **Konsenzus Wall Street:** Doporučení je **STRONG_BUY** s očekávaným zhodnocením **+36.2% (cílová cena Wall Street: $635.32)**.\n* **Technická kondice:** Cena ($466.63) vůči SMA 50 ($495.65) a SMA 200 ($450.47). Wilderovo RSI činí **49.7**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **24.35** (Forward P/E: **19.28**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **28.5%**, volné cash flow: **2,994,125,056 USD**.\n* **Odchylka od maxima:** Akcie je **-16.5%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.*\n  - *Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO*\n  - *1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell*\n"
+    "JKHY": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **8.8%**, čistá zisková marže **20.0%** a ROE **24.3%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+25.2% (cílová cena Wall Street: $198.84)**.\n* **Technická kondice:** Cena ($158.8) vůči SMA 50 ($165.53) a SMA 200 ($153.9). Wilderovo RSI činí **47.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **21.81** (Forward P/E: **19.88**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **5.7%**, volné cash flow: **403,928,256 USD**.\n* **Odchylka od maxima:** Akcie je **-17.9%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Jack Henry & Associates Stock: Is JKHY Underperforming the Technology Sector?*\n  - *Jack Henry Vs Corpay: Which Stock Is The Better Buy?*\n  - *Jack Henry & Associates (JKHY) Faces A Barclays Downgrade, Is The Stock A Bargain?*\n",
+    "SEIC": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **14.4%**, čistá zisková marže **28.1%** a ROE **27.3%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+20.8% (cílová cena Wall Street: $121.62)**.\n* **Technická kondice:** Cena ($100.71) vůči SMA 50 ($104.43) a SMA 200 ($96.98). Wilderovo RSI činí **45.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **17.51** (Forward P/E: **14.37**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **2.4%**, volné cash flow: **408,630,368 USD**.\n* **Odchylka od maxima:** Akcie je **-10.2%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *ETF Platform Win Might Change The Case For Investing In SEI Investments (SEIC)*\n  - *The Average Savings Account Pays Just 0.39%. These 6 Dividend Stocks Pay More*\n  - *Can SEI Investments' Dividend Hike Boost Its Income Appeal?*\n",
+    "TEL": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **11.9%**, čistá zisková marže **16.4%** a ROE **24.6%**.\n* **Konsenzus Wall Street:** Doporučení je **BUY** s očekávaným zhodnocením **+15.2% (cílová cena Wall Street: $253.95)**.\n* **Technická kondice:** Cena ($220.36) vůči SMA 50 ($213.26) a SMA 200 ($210.52). Wilderovo RSI činí **58.0**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **19.91** (Forward P/E: **14.36**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **45.8%**, volné cash flow: **2,242,374,912 USD**.\n* **Odchylka od maxima:** Akcie je **-12.7%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Is Heat Shrink Tube Growth Altering The Investment Case For TE Connectivity (TEL)?*\n  - *Amphenol's Industrial Sales: Can Growth Hold After a 60% Surge?*\n  - *Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals*\n",
+    "MSFT": "⚠️ *Poznámka: Gemini API vrátilo chybu (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}). Zobrazuji záložní hloubkový datový rozbor:*\n\n**1. Býčí teze (Tvrdá data a katalyzátory):**\n* **Růst a rentabilita:** Meziroční růst tržeb dosahuje **18.8%**, čistá zisková marže **41.2%** a ROE **34.2%**.\n* **Konsenzus Wall Street:** Doporučení je **STRONG_BUY** s očekávaným zhodnocením **+36.2% (cílová cena Wall Street: $635.32)**.\n* **Technická kondice:** Cena ($466.63) vůči SMA 50 ($495.65) a SMA 200 ($450.47). Wilderovo RSI činí **49.7**.\n\n**2. Medvědí teze (Rizika z rozvahy a ocenění):**\n* **Ocenění (Valuace):** Trailing P/E je **24.35** (Forward P/E: **19.26**).\n* **Zadlužení a FCF:** Poměr Debt/Equity činí **28.5%**, volné cash flow: **2,994,125,056 USD**.\n* **Odchylka od maxima:** Akcie je **-16.5%** od svého 52týdenního maxima.\n\n**3. Aktuální titulky a zprávy:**\n  - *Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy*\n  - *OpenAI's AI agents held a virtual wedding, made a 'daughter'*\n  - *In 2027, we'll become bot bosses*\n"
   },
   "portfolio_audits": [
     {
@@ -10352,7 +10352,7 @@
       "sector": "Information Technology",
       "price": 466.63,
       "pe": 24.35,
-      "forward_pe": 19.28,
+      "forward_pe": 19.26,
       "debt_to_equity": 28.5,
       "rev_growth_pct": 18.8,
       "profit_margin_pct": 41.2,
@@ -10378,11 +10378,11 @@
         "Stabilní/rostoucí tržby (+18.8% YoY)"
       ],
       "news": [
-        "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
-        "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-        "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem"
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+        "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+        "In 2027, we'll become bot bosses",
+        "Oracle Stock Shows Where An AI Bubble Would Burst",
+        "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI"
       ],
       "shares": 5.0,
       "buy_price": 380.0,
@@ -10424,11 +10424,11 @@
         "Stabilní/rostoucí tržby (+103.2% YoY)"
       ],
       "news": [
-        "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
-        "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-        "Is Nvidia Stock a Buy Right Now?",
-        "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street"
+        "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+        "In 2027, we'll become bot bosses",
+        "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+        "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
+        "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy"
       ],
       "shares": 10.0,
       "buy_price": 110.0,
@@ -10464,11 +10464,11 @@
       "score": 0,
       "reasons": [],
       "news": [
-        "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
-        "Altria vs. Johnson & Johnson: Which Dividend Stock Pays You More in 10 Years?",
-        "Are You Sure You Understand JNJ Stock's Risk?",
-        "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
-        "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test"
+        "A Weak Year Hasn't Made Abbott Stock Cheap",
+        "A Johnson & Johnson Heir Married His Former Maid Eight Days After His Divorce. None of His Six Children Came. He Left Her Nearly Everything, and All Six Went to Court",
+        "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+        "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
+        "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027."
       ],
       "shares": 8.0,
       "buy_price": 155.0,
